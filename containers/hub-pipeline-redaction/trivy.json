@@ -2,7 +2,7 @@
   "ArtifactID": "sha256:b7563100dc0cbfd9faf33e7b10843fe3dfc30305fae7877fd44724e9e9bed4b5",
   "ArtifactName": "ghcr.io/uug-ai/hub-pipeline-redaction@sha256:58b9a3d47b5a7e2036581623e1d6b3623c728462911c977341525625b89e8fe1",
   "ArtifactType": "container_image",
-  "CreatedAt": "2026-11-28T03:50:46.147892629Z",
+  "CreatedAt": "2026-11-29T03:50:40.320807995Z",
   "Metadata": {
     "DiffIDs": [
       "sha256:e56ec1aa98375033e9b733039a6f99a3b4d084d15b396b32505e0b10cc48a96e",
@@ -299,7 +299,7 @@
     ],
     "Size": 325137408
   },
-  "ReportID": "01a22046-e283-7d98-8d0e-9d9ce69edced",
+  "ReportID": "01a2256d-27c0-7c4e-989e-2ca430dc58b5",
   "Results": [
     {
       "Class": "os-pkgs",
@@ -5081,6 +5081,854 @@
       "Target": "ghcr.io/uug-ai/hub-pipeline-redaction@sha256:58b9a3d47b5a7e2036581623e1d6b3623c728462911c977341525625b89e8fe1 (wolfi 20230201)",
       "Type": "wolfi",
       "Vulnerabilities": [
+        {
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8,
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            },
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.4 before 9.1 contains a heap out-of-bounds read and write vulnerability in libavfilter/vf_deband.c that allows attackers to corrupt heap memory by sending a runtime coupling command. Attackers can send a 'deband coupling 1' command via sendcmd or an unauthenticated zmq filter, making chroma planes be processed at luma dimensions to crash the process or potentially execute code.",
+          "Fingerprint": "sha256:96b3ac62e2390c0d7bf02906bfacf004d20bc4c142ef65938f3bb8557fd3c161",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T17:26:04.777Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "7d0b3e4a2137c14e"
+          },
+          "PkgName": "ffmpeg-9.0",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135736",
+          "PublishedDate": "2026-11-24T04:17:32.5Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135736",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/vf_deband.c#L212",
+            "https://github.com/FFmpeg/FFmpeg/commit/24ad423d908cd595c983b6c503ddb0ee94901ba2",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135736",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135736",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.4-before-9.1-heap-out-of-bounds-write-via-deband-filter-coupling-command"
+          ],
+          "Severity": "CRITICAL",
+          "SeveritySource": "nvd",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds write via deband filter coupling command",
+          "VendorSeverity": {
+            "nvd": 4,
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135736"
+        },
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.3 before 9.1 contains a heap out-of-bounds read and write vulnerability in the dynaudnorm filter because cqueue_resize() miscalculates gain history queue element counts when gausssize changes at runtime. Attackers can send gausssize commands via asendcmd scripts or an unauthenticated azmq filter to corrupt heap memory, crashing the process or potentially executing code.",
+          "Fingerprint": "sha256:384dd92ef904ce8a6b0fec4d264c177148bec2c7f7712f8914768858d0be2b84",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T18:25:47.82Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "7d0b3e4a2137c14e"
+          },
+          "PkgName": "ffmpeg-9.0",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135743",
+          "PublishedDate": "2026-11-24T04:17:33.657Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135743",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/af_dynaudnorm.c#L261",
+            "https://github.com/FFmpeg/FFmpeg/commit/3dd257f99b5cdc1bf38e1cadff1e34ec559c7b7c",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135743",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135743",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.3-before-9.1-heap-out-of-bounds-read-write-via-dynaudnorm-filter"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds read/write via dynaudnorm filter gausssize resize",
+          "VendorSeverity": {
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135743"
+        },
+        {
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8,
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            },
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.4 before 9.1 contains a heap out-of-bounds read and write vulnerability in libavfilter/vf_deband.c that allows attackers to corrupt heap memory by sending a runtime coupling command. Attackers can send a 'deband coupling 1' command via sendcmd or an unauthenticated zmq filter, making chroma planes be processed at luma dimensions to crash the process or potentially execute code.",
+          "Fingerprint": "sha256:d98d222efa19d4b4228bb6eaf979b8b3008a8eae9414439d50f3ef8a06386c65",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T17:26:04.777Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libavcodec63@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libavcodec63@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "a62d6f9d87600814"
+          },
+          "PkgName": "ffmpeg-9.0-libavcodec63",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135736",
+          "PublishedDate": "2026-11-24T04:17:32.5Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135736",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/vf_deband.c#L212",
+            "https://github.com/FFmpeg/FFmpeg/commit/24ad423d908cd595c983b6c503ddb0ee94901ba2",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135736",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135736",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.4-before-9.1-heap-out-of-bounds-write-via-deband-filter-coupling-command"
+          ],
+          "Severity": "CRITICAL",
+          "SeveritySource": "nvd",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds write via deband filter coupling command",
+          "VendorSeverity": {
+            "nvd": 4,
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135736"
+        },
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.3 before 9.1 contains a heap out-of-bounds read and write vulnerability in the dynaudnorm filter because cqueue_resize() miscalculates gain history queue element counts when gausssize changes at runtime. Attackers can send gausssize commands via asendcmd scripts or an unauthenticated azmq filter to corrupt heap memory, crashing the process or potentially executing code.",
+          "Fingerprint": "sha256:eed931bea0426b8241b3d269c1dd44abf31bea1d32c1a9f28cf46ef55053837d",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T18:25:47.82Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libavcodec63@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libavcodec63@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "a62d6f9d87600814"
+          },
+          "PkgName": "ffmpeg-9.0-libavcodec63",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135743",
+          "PublishedDate": "2026-11-24T04:17:33.657Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135743",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/af_dynaudnorm.c#L261",
+            "https://github.com/FFmpeg/FFmpeg/commit/3dd257f99b5cdc1bf38e1cadff1e34ec559c7b7c",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135743",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135743",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.3-before-9.1-heap-out-of-bounds-read-write-via-dynaudnorm-filter"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds read/write via dynaudnorm filter gausssize resize",
+          "VendorSeverity": {
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135743"
+        },
+        {
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8,
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            },
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.4 before 9.1 contains a heap out-of-bounds read and write vulnerability in libavfilter/vf_deband.c that allows attackers to corrupt heap memory by sending a runtime coupling command. Attackers can send a 'deband coupling 1' command via sendcmd or an unauthenticated zmq filter, making chroma planes be processed at luma dimensions to crash the process or potentially execute code.",
+          "Fingerprint": "sha256:84a7cd18001d52cf886994e6a1face80ba67ca241720743e083b955404e6d730",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T17:26:04.777Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libavdevice63@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libavdevice63@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "b89c5d63440d56d5"
+          },
+          "PkgName": "ffmpeg-9.0-libavdevice63",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135736",
+          "PublishedDate": "2026-11-24T04:17:32.5Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135736",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/vf_deband.c#L212",
+            "https://github.com/FFmpeg/FFmpeg/commit/24ad423d908cd595c983b6c503ddb0ee94901ba2",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135736",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135736",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.4-before-9.1-heap-out-of-bounds-write-via-deband-filter-coupling-command"
+          ],
+          "Severity": "CRITICAL",
+          "SeveritySource": "nvd",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds write via deband filter coupling command",
+          "VendorSeverity": {
+            "nvd": 4,
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135736"
+        },
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.3 before 9.1 contains a heap out-of-bounds read and write vulnerability in the dynaudnorm filter because cqueue_resize() miscalculates gain history queue element counts when gausssize changes at runtime. Attackers can send gausssize commands via asendcmd scripts or an unauthenticated azmq filter to corrupt heap memory, crashing the process or potentially executing code.",
+          "Fingerprint": "sha256:e317ebbf19ce5f360457ffa6c9aa845a8485ede3ce8a1d9eef5b4900e8160b1f",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T18:25:47.82Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libavdevice63@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libavdevice63@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "b89c5d63440d56d5"
+          },
+          "PkgName": "ffmpeg-9.0-libavdevice63",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135743",
+          "PublishedDate": "2026-11-24T04:17:33.657Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135743",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/af_dynaudnorm.c#L261",
+            "https://github.com/FFmpeg/FFmpeg/commit/3dd257f99b5cdc1bf38e1cadff1e34ec559c7b7c",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135743",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135743",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.3-before-9.1-heap-out-of-bounds-read-write-via-dynaudnorm-filter"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds read/write via dynaudnorm filter gausssize resize",
+          "VendorSeverity": {
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135743"
+        },
+        {
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8,
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            },
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.4 before 9.1 contains a heap out-of-bounds read and write vulnerability in libavfilter/vf_deband.c that allows attackers to corrupt heap memory by sending a runtime coupling command. Attackers can send a 'deband coupling 1' command via sendcmd or an unauthenticated zmq filter, making chroma planes be processed at luma dimensions to crash the process or potentially execute code.",
+          "Fingerprint": "sha256:4b9c6b53e1259ddd83ec3a3c68d908db6fca9d5b565a5f09551652beda8d04b2",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T17:26:04.777Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libavfilter12@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libavfilter12@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "9efcf44784df066c"
+          },
+          "PkgName": "ffmpeg-9.0-libavfilter12",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135736",
+          "PublishedDate": "2026-11-24T04:17:32.5Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135736",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/vf_deband.c#L212",
+            "https://github.com/FFmpeg/FFmpeg/commit/24ad423d908cd595c983b6c503ddb0ee94901ba2",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135736",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135736",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.4-before-9.1-heap-out-of-bounds-write-via-deband-filter-coupling-command"
+          ],
+          "Severity": "CRITICAL",
+          "SeveritySource": "nvd",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds write via deband filter coupling command",
+          "VendorSeverity": {
+            "nvd": 4,
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135736"
+        },
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.3 before 9.1 contains a heap out-of-bounds read and write vulnerability in the dynaudnorm filter because cqueue_resize() miscalculates gain history queue element counts when gausssize changes at runtime. Attackers can send gausssize commands via asendcmd scripts or an unauthenticated azmq filter to corrupt heap memory, crashing the process or potentially executing code.",
+          "Fingerprint": "sha256:3746c9e2091009c2347bd684ac52ca69d302140f9d47627b34c1633a153bdf8e",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T18:25:47.82Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libavfilter12@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libavfilter12@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "9efcf44784df066c"
+          },
+          "PkgName": "ffmpeg-9.0-libavfilter12",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135743",
+          "PublishedDate": "2026-11-24T04:17:33.657Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135743",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/af_dynaudnorm.c#L261",
+            "https://github.com/FFmpeg/FFmpeg/commit/3dd257f99b5cdc1bf38e1cadff1e34ec559c7b7c",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135743",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135743",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.3-before-9.1-heap-out-of-bounds-read-write-via-dynaudnorm-filter"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds read/write via dynaudnorm filter gausssize resize",
+          "VendorSeverity": {
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135743"
+        },
+        {
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8,
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            },
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.4 before 9.1 contains a heap out-of-bounds read and write vulnerability in libavfilter/vf_deband.c that allows attackers to corrupt heap memory by sending a runtime coupling command. Attackers can send a 'deband coupling 1' command via sendcmd or an unauthenticated zmq filter, making chroma planes be processed at luma dimensions to crash the process or potentially execute code.",
+          "Fingerprint": "sha256:415e51ff8d59c7e4cdaf4f9b07ab6651c0be7daf25575ff45eabf3767b49fc3d",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T17:26:04.777Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libavformat63@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libavformat63@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "f58e9536e83669c9"
+          },
+          "PkgName": "ffmpeg-9.0-libavformat63",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135736",
+          "PublishedDate": "2026-11-24T04:17:32.5Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135736",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/vf_deband.c#L212",
+            "https://github.com/FFmpeg/FFmpeg/commit/24ad423d908cd595c983b6c503ddb0ee94901ba2",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135736",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135736",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.4-before-9.1-heap-out-of-bounds-write-via-deband-filter-coupling-command"
+          ],
+          "Severity": "CRITICAL",
+          "SeveritySource": "nvd",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds write via deband filter coupling command",
+          "VendorSeverity": {
+            "nvd": 4,
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135736"
+        },
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.3 before 9.1 contains a heap out-of-bounds read and write vulnerability in the dynaudnorm filter because cqueue_resize() miscalculates gain history queue element counts when gausssize changes at runtime. Attackers can send gausssize commands via asendcmd scripts or an unauthenticated azmq filter to corrupt heap memory, crashing the process or potentially executing code.",
+          "Fingerprint": "sha256:62207473bcbbfc151e94090f07e8760abfe54130c0b392ce2ad2674ffbf585ac",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T18:25:47.82Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libavformat63@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libavformat63@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "f58e9536e83669c9"
+          },
+          "PkgName": "ffmpeg-9.0-libavformat63",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135743",
+          "PublishedDate": "2026-11-24T04:17:33.657Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135743",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/af_dynaudnorm.c#L261",
+            "https://github.com/FFmpeg/FFmpeg/commit/3dd257f99b5cdc1bf38e1cadff1e34ec559c7b7c",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135743",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135743",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.3-before-9.1-heap-out-of-bounds-read-write-via-dynaudnorm-filter"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds read/write via dynaudnorm filter gausssize resize",
+          "VendorSeverity": {
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135743"
+        },
+        {
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8,
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            },
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.4 before 9.1 contains a heap out-of-bounds read and write vulnerability in libavfilter/vf_deband.c that allows attackers to corrupt heap memory by sending a runtime coupling command. Attackers can send a 'deband coupling 1' command via sendcmd or an unauthenticated zmq filter, making chroma planes be processed at luma dimensions to crash the process or potentially execute code.",
+          "Fingerprint": "sha256:f25b1e7a01b71cf3a62c975ffa441e9f6c7f06b89880c354e3994839888d60d9",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T17:26:04.777Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libavutil61@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libavutil61@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "f7157508b55fcc93"
+          },
+          "PkgName": "ffmpeg-9.0-libavutil61",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135736",
+          "PublishedDate": "2026-11-24T04:17:32.5Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135736",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/vf_deband.c#L212",
+            "https://github.com/FFmpeg/FFmpeg/commit/24ad423d908cd595c983b6c503ddb0ee94901ba2",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135736",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135736",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.4-before-9.1-heap-out-of-bounds-write-via-deband-filter-coupling-command"
+          ],
+          "Severity": "CRITICAL",
+          "SeveritySource": "nvd",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds write via deband filter coupling command",
+          "VendorSeverity": {
+            "nvd": 4,
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135736"
+        },
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.3 before 9.1 contains a heap out-of-bounds read and write vulnerability in the dynaudnorm filter because cqueue_resize() miscalculates gain history queue element counts when gausssize changes at runtime. Attackers can send gausssize commands via asendcmd scripts or an unauthenticated azmq filter to corrupt heap memory, crashing the process or potentially executing code.",
+          "Fingerprint": "sha256:d90d42dcd32c2c5852be741f88da5f1ce18b2fc9f4894a864e9b8cb1102575ec",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T18:25:47.82Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libavutil61@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libavutil61@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "f7157508b55fcc93"
+          },
+          "PkgName": "ffmpeg-9.0-libavutil61",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135743",
+          "PublishedDate": "2026-11-24T04:17:33.657Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135743",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/af_dynaudnorm.c#L261",
+            "https://github.com/FFmpeg/FFmpeg/commit/3dd257f99b5cdc1bf38e1cadff1e34ec559c7b7c",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135743",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135743",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.3-before-9.1-heap-out-of-bounds-read-write-via-dynaudnorm-filter"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds read/write via dynaudnorm filter gausssize resize",
+          "VendorSeverity": {
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135743"
+        },
+        {
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8,
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            },
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.4 before 9.1 contains a heap out-of-bounds read and write vulnerability in libavfilter/vf_deband.c that allows attackers to corrupt heap memory by sending a runtime coupling command. Attackers can send a 'deband coupling 1' command via sendcmd or an unauthenticated zmq filter, making chroma planes be processed at luma dimensions to crash the process or potentially execute code.",
+          "Fingerprint": "sha256:7b13b9492e8580352dfe03b40e3c8626feb6cb5d111b54468a3b85dec94bf09a",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T17:26:04.777Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libswresample7@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libswresample7@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "2e5afb7c493f342b"
+          },
+          "PkgName": "ffmpeg-9.0-libswresample7",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135736",
+          "PublishedDate": "2026-11-24T04:17:32.5Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135736",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/vf_deband.c#L212",
+            "https://github.com/FFmpeg/FFmpeg/commit/24ad423d908cd595c983b6c503ddb0ee94901ba2",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135736",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135736",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.4-before-9.1-heap-out-of-bounds-write-via-deband-filter-coupling-command"
+          ],
+          "Severity": "CRITICAL",
+          "SeveritySource": "nvd",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds write via deband filter coupling command",
+          "VendorSeverity": {
+            "nvd": 4,
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135736"
+        },
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.3 before 9.1 contains a heap out-of-bounds read and write vulnerability in the dynaudnorm filter because cqueue_resize() miscalculates gain history queue element counts when gausssize changes at runtime. Attackers can send gausssize commands via asendcmd scripts or an unauthenticated azmq filter to corrupt heap memory, crashing the process or potentially executing code.",
+          "Fingerprint": "sha256:ffb18d90ad4d9f5e1833ee37050dba6cfe5765aa9955a324a7753d472335eb75",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T18:25:47.82Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libswresample7@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libswresample7@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "2e5afb7c493f342b"
+          },
+          "PkgName": "ffmpeg-9.0-libswresample7",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135743",
+          "PublishedDate": "2026-11-24T04:17:33.657Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135743",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/af_dynaudnorm.c#L261",
+            "https://github.com/FFmpeg/FFmpeg/commit/3dd257f99b5cdc1bf38e1cadff1e34ec559c7b7c",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135743",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135743",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.3-before-9.1-heap-out-of-bounds-read-write-via-dynaudnorm-filter"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds read/write via dynaudnorm filter gausssize resize",
+          "VendorSeverity": {
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135743"
+        },
+        {
+          "CVSS": {
+            "nvd": {
+              "V3Score": 9.8,
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            },
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.4 before 9.1 contains a heap out-of-bounds read and write vulnerability in libavfilter/vf_deband.c that allows attackers to corrupt heap memory by sending a runtime coupling command. Attackers can send a 'deband coupling 1' command via sendcmd or an unauthenticated zmq filter, making chroma planes be processed at luma dimensions to crash the process or potentially execute code.",
+          "Fingerprint": "sha256:fcb214109fa63bd7c9b4905963b39740ffad30c6dfd75f705713ff89e2ffa12d",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T17:26:04.777Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libswscale10@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libswscale10@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "9e5ecb0ac345a1ab"
+          },
+          "PkgName": "ffmpeg-9.0-libswscale10",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135736",
+          "PublishedDate": "2026-11-24T04:17:32.5Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135736",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/vf_deband.c#L212",
+            "https://github.com/FFmpeg/FFmpeg/commit/24ad423d908cd595c983b6c503ddb0ee94901ba2",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135736",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135736",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.4-before-9.1-heap-out-of-bounds-write-via-deband-filter-coupling-command"
+          ],
+          "Severity": "CRITICAL",
+          "SeveritySource": "nvd",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds write via deband filter coupling command",
+          "VendorSeverity": {
+            "nvd": 4,
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135736"
+        },
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 8.1,
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-787"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "FFmpeg 4.3 before 9.1 contains a heap out-of-bounds read and write vulnerability in the dynaudnorm filter because cqueue_resize() miscalculates gain history queue element counts when gausssize changes at runtime. Attackers can send gausssize commands via asendcmd scripts or an unauthenticated azmq filter to corrupt heap memory, crashing the process or potentially executing code.",
+          "Fingerprint": "sha256:5b08373d763c014e36543bdc1c7e24676ea485d3f5dcd966ef274b268b3c4f40",
+          "FixedVersion": "9.0.2-r12",
+          "InstalledVersion": "9.0.2-r10",
+          "LastModifiedDate": "2026-11-24T18:25:47.82Z",
+          "Layer": {
+            "DiffID": "sha256:f87d79902c67e23c6af8b0050a6a93094785ab39a503d74ca8962acf47f5ed5f",
+            "Digest": "sha256:1cefecca3fd25258b129314bf857580924fc8100865ef99c7485fd1c19e9c72e"
+          },
+          "PkgID": "ffmpeg-9.0-libswscale10@9.0.2-r10",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ffmpeg-9.0-libswscale10@9.0.2-r10?arch=x86_64\u0026distro=20230201",
+            "UID": "9e5ecb0ac345a1ab"
+          },
+          "PkgName": "ffmpeg-9.0-libswscale10",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-135743",
+          "PublishedDate": "2026-11-24T04:17:33.657Z",
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-135743",
+            "https://code.ffmpeg.org/FFmpeg/FFmpeg/pulls/26081",
+            "https://github.com/FFmpeg/FFmpeg",
+            "https://github.com/FFmpeg/FFmpeg/blob/n9.0.2/libavfilter/af_dynaudnorm.c#L261",
+            "https://github.com/FFmpeg/FFmpeg/commit/3dd257f99b5cdc1bf38e1cadff1e34ec559c7b7c",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-135743",
+            "https://www.cve.org/CVERecord?id=CVE-2026-135743",
+            "https://www.vulncheck.com/advisories/ffmpeg-4.3-before-9.1-heap-out-of-bounds-read-write-via-dynaudnorm-filter"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "ffmpeg: ffmpeg: Heap out-of-bounds read/write via dynaudnorm filter gausssize resize",
+          "VendorSeverity": {
+            "redhat": 3
+          },
+          "VulnerabilityID": "CVE-2026-135743"
+        },
         {
           "CVSS": {
             "redhat": {
