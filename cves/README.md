@@ -1,6 +1,6 @@
 # Critical and high vulnerability findings
 
-Generated at `2026-11-29T03:48:04Z` from the latest available Trivy container reports. Occurrences count every affected package record across scanned images; one advisory can therefore occur more than once in one or more repositories.
+Generated at `2026-11-30T03:48:13Z` from the latest available Trivy container reports. Occurrences count every affected package record across scanned images; one advisory can therefore occur more than once in one or more repositories.
 
 **530 unique findings**: 22 critical and 508 high, with 1003 total occurrences.
 
@@ -114,7 +114,7 @@ Generated at `2026-11-29T03:48:04Z` from the latest available Trivy container re
 | HIGH | [CVE-2026-45447](https://avd.aquasec.com/nvd/cve-2026-45447) | 2 | 2 | hub-objecttracking | libssl3@3.0.2-0ubuntu1.15, openssl@3.0.2-0ubuntu1.15 |
 | HIGH | [CVE-2026-66046](https://avd.aquasec.com/nvd/cve-2026-66046) | 2 | 2 | hub-pipeline-classifier | libexpat1-dev@2.5.0-1+deb12u3, libexpat1@2.5.0-1+deb12u3 |
 | HIGH | [CVE-2026-77214](https://avd.aquasec.com/nvd/cve-2026-77214) | 2 | 2 | hub-pipeline-classifier | libexpat1-dev@2.5.0-1+deb12u3, libexpat1@2.5.0-1+deb12u3 |
-| HIGH | [CVE-2026-85091](https://avd.aquasec.com/nvd/cve-2026-85091) | 2 | 0 | hub-pipeline-classifier | zlib1g-dev@1:1.2.13.dfsg-1, zlib1g@1:1.2.13.dfsg-1 |
+| HIGH | [CVE-2026-85091](https://avd.aquasec.com/nvd/cve-2026-85091) | 2 | 2 | hub-pipeline-classifier | zlib1g-dev@1:1.2.13.dfsg-1, zlib1g@1:1.2.13.dfsg-1 |
 | HIGH | [CVE-2026-93990](https://avd.aquasec.com/nvd/cve-2026-93990) | 2 | 2 | hub-pipeline-classifier | libexpat1-dev@2.5.0-1+deb12u3, libexpat1@2.5.0-1+deb12u3 |
 | HIGH | [CVE-2026-97687](https://avd.aquasec.com/nvd/cve-2026-97687) | 2 | 2 | hub-pipeline-classifier | urllib3@2.2.1, urllib3@2.7.0 |
 | HIGH | [CVE-2026-97689](https://avd.aquasec.com/nvd/cve-2026-97689) | 2 | 2 | hub-pipeline-classifier | urllib3@2.2.1, urllib3@2.7.0 |

@@ -2,7 +2,7 @@
   "ArtifactID": "sha256:9990ae23b951ce992d94e589c5da90f5b92def94907d8ccbe494c02a59f3d43a",
   "ArtifactName": "ghcr.io/uug-ai/hub-pipeline-classifier@sha256:9ebf8b1a7191b4a17e50bf63db1e42d11e5446f6285c0aaed0ab8c921bc7904d",
   "ArtifactType": "container_image",
-  "CreatedAt": "2026-11-29T03:50:21.980838247Z",
+  "CreatedAt": "2026-11-30T03:50:21.606747312Z",
   "Metadata": {
     "DiffIDs": [
       "sha256:1d69a5fd31932841d7825ef4780c06f008eea65aaa9f3110fe09d5832ed5c7d8",
@@ -647,7 +647,7 @@
     ],
     "Size": 6849133056
   },
-  "ReportID": "01a2256c-e01c-7cc0-a1eb-7a423ab96ea2",
+  "ReportID": "01a22a93-3aa6-7b5d-8156-346e2abdf335",
   "Results": [
     {
       "Class": "os-pkgs",
@@ -59728,6 +59728,7 @@
           "Title": "git: git: Heap corruption via integer overflow in merge size calculations",
           "VendorSeverity": {
             "amazon": 3,
+            "azure": 3,
             "bitnami": 3,
             "redhat": 3
           },
@@ -59787,6 +59788,7 @@
           "Title": "git: Git: Arbitrary code execution via unsafe submodule metadata during recursive clones",
           "VendorSeverity": {
             "amazon": 3,
+            "azure": 3,
             "bitnami": 3,
             "redhat": 3
           },
@@ -59838,6 +59840,7 @@
           "Title": "git: git: Arbitrary file system access via fast-import features",
           "VendorSeverity": {
             "amazon": 3,
+            "azure": 2,
             "bitnami": 2,
             "redhat": 3
           },
@@ -60231,6 +60234,7 @@
           "Title": "git: git: Heap corruption via integer overflow in merge size calculations",
           "VendorSeverity": {
             "amazon": 3,
+            "azure": 3,
             "bitnami": 3,
             "redhat": 3
           },
@@ -60290,6 +60294,7 @@
           "Title": "git: Git: Arbitrary code execution via unsafe submodule metadata during recursive clones",
           "VendorSeverity": {
             "amazon": 3,
+            "azure": 3,
             "bitnami": 3,
             "redhat": 3
           },
@@ -60341,6 +60346,7 @@
           "Title": "git: git: Arbitrary file system access via fast-import features",
           "VendorSeverity": {
             "amazon": 3,
+            "azure": 2,
             "bitnami": 2,
             "redhat": 3
           },
@@ -156621,6 +156627,120 @@
           "VulnerabilityID": "CVE-2026-111153"
         },
         {
+          "CweIDs": [
+            "CWE-476"
+          ],
+          "DataSource": {
+            "ID": "debian",
+            "Name": "Debian Security Tracker",
+            "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
+          },
+          "Description": "The certificate authentication info handling in gnutls from 2.5.9 up to 3.8.13 does not reset the certificate count and list pointer when re-allocation of raw_certificate_list fails, which allows remote attackers to cause a denial of service for a peer under heap pressure.",
+          "Fingerprint": "sha256:fce1d5582e69112a0503e7a3f4e7e00d961b3a69a51b4925d36fe69866af5fe6",
+          "InstalledVersion": "3.7.9-2+deb12u7",
+          "LastModifiedDate": "2026-11-23T16:06:05.54Z",
+          "Layer": {
+            "DiffID": "sha256:1d69a5fd31932841d7825ef4780c06f008eea65aaa9f3110fe09d5832ed5c7d8",
+            "Digest": "sha256:dbaa5c62f0ed2acebf15ba5fc565cb938c8495c0b77e1acfab05f5a7354ab1a9"
+          },
+          "PkgID": "libgnutls30@3.7.9-2+deb12u7",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/debian/libgnutls30@3.7.9-2%2Bdeb12u7?arch=amd64\u0026distro=debian-12.15",
+            "UID": "1825cdc4e3258ffb"
+          },
+          "PkgName": "libgnutls30",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-127039",
+          "PublishedDate": "2026-11-19T00:17:41.443Z",
+          "References": [
+            "https://gitlab.com/gnutls/gnutls/-/work_items/1863",
+            "https://gnutls.org/security-new.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-127039"
+          ],
+          "Severity": "MEDIUM",
+          "Status": "fix_deferred",
+          "Title": "The certificate authentication info handling in gnutls from 2.5.9 up t ...",
+          "VendorSeverity": {
+            "azure": 2
+          },
+          "VulnerabilityID": "CVE-2026-127039"
+        },
+        {
+          "CweIDs": [
+            "CWE-476"
+          ],
+          "DataSource": {
+            "ID": "debian",
+            "Name": "Debian Security Tracker",
+            "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
+          },
+          "Description": "The RSA-PSK ClientKeyExchange handler in gnutls before 3.8.14 does not return after detecting a memory allocation failure when copying the PSK username, which allows remote attackers to cause a denial of service for a peer under heap pressure.",
+          "Fingerprint": "sha256:968198862a7b428f44a93dab8945fadae3a8c2697c481a90b7a4c0460f962635",
+          "InstalledVersion": "3.7.9-2+deb12u7",
+          "LastModifiedDate": "2026-11-23T16:06:05.54Z",
+          "Layer": {
+            "DiffID": "sha256:1d69a5fd31932841d7825ef4780c06f008eea65aaa9f3110fe09d5832ed5c7d8",
+            "Digest": "sha256:dbaa5c62f0ed2acebf15ba5fc565cb938c8495c0b77e1acfab05f5a7354ab1a9"
+          },
+          "PkgID": "libgnutls30@3.7.9-2+deb12u7",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/debian/libgnutls30@3.7.9-2%2Bdeb12u7?arch=amd64\u0026distro=debian-12.15",
+            "UID": "1825cdc4e3258ffb"
+          },
+          "PkgName": "libgnutls30",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-127040",
+          "PublishedDate": "2026-11-19T00:17:41.597Z",
+          "References": [
+            "https://gitlab.com/gnutls/gnutls/-/work_items/1868",
+            "https://gnutls.org/security-new.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-127040"
+          ],
+          "Severity": "MEDIUM",
+          "Status": "fix_deferred",
+          "Title": "The RSA-PSK ClientKeyExchange handler in gnutls before 3.8.14 does not ...",
+          "VendorSeverity": {
+            "azure": 2
+          },
+          "VulnerabilityID": "CVE-2026-127040"
+        },
+        {
+          "CweIDs": [
+            "CWE-415"
+          ],
+          "DataSource": {
+            "ID": "debian",
+            "Name": "Debian Security Tracker",
+            "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
+          },
+          "Description": "A double free in the X.509 name constraints enforcement of GnuTLS 3.8.13 on all platforms allows a remote attacker to cause a denial of service (application crash) via a certificate chain containing a NameConstraints extension processed while the application is under memory pressure. When an already populated name constraints object is reinitialized, previously freed list pointers are not cleared, so a memory allocation failure precisely at reinitialization leaves a dangling pointer that is freed again during a later cleanup.",
+          "Fingerprint": "sha256:a912994178ea2dbf56a908cd6e8833bb43bfa7f951e0da072eb75eaa53d3479b",
+          "InstalledVersion": "3.7.9-2+deb12u7",
+          "LastModifiedDate": "2026-11-23T16:06:05.54Z",
+          "Layer": {
+            "DiffID": "sha256:1d69a5fd31932841d7825ef4780c06f008eea65aaa9f3110fe09d5832ed5c7d8",
+            "Digest": "sha256:dbaa5c62f0ed2acebf15ba5fc565cb938c8495c0b77e1acfab05f5a7354ab1a9"
+          },
+          "PkgID": "libgnutls30@3.7.9-2+deb12u7",
+          "PkgIdentifier": {
+            "PURL": "pkg:deb/debian/libgnutls30@3.7.9-2%2Bdeb12u7?arch=amd64\u0026distro=debian-12.15",
+            "UID": "1825cdc4e3258ffb"
+          },
+          "PkgName": "libgnutls30",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-127231",
+          "PublishedDate": "2026-11-19T00:17:41.717Z",
+          "References": [
+            "https://gitlab.com/gnutls/gnutls/-/work_items/1906",
+            "https://gnutls.org/security-new.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-127231"
+          ],
+          "Severity": "MEDIUM",
+          "Status": "fix_deferred",
+          "Title": "A double free in the X.509 name constraints enforcement of GnuTLS 3.8. ...",
+          "VendorSeverity": {
+            "azure": 2
+          },
+          "VulnerabilityID": "CVE-2026-127231"
+        },
+        {
           "CVSS": {
             "nvd": {
               "V2Score": 4.3,
@@ -156855,6 +156975,7 @@
           "Status": "affected",
           "Title": "gnutls: gnutls: Information disclosure via hostname verification bypass",
           "VendorSeverity": {
+            "azure": 3,
             "debian": 1,
             "redhat": 2,
             "ubuntu": 2
@@ -156902,6 +157023,7 @@
           "Status": "affected",
           "Title": "gnutls: gnutls: Cross-domain certificate restriction bypass via incomplete X.509 validation",
           "VendorSeverity": {
+            "azure": 2,
             "debian": 1,
             "redhat": 2,
             "ubuntu": 2
@@ -156956,6 +157078,7 @@
           "Status": "affected",
           "Title": "gnutls: gnutls: legitimate user certificates incorrectly rejected causing denial of service",
           "VendorSeverity": {
+            "azure": 3,
             "debian": 1,
             "redhat": 2,
             "ubuntu": 2
@@ -157002,113 +157125,12 @@
           "Status": "affected",
           "Title": "gnutls: gnutls: certificates with invalid extensions incorrectly accepted",
           "VendorSeverity": {
+            "azure": 1,
             "debian": 1,
             "redhat": 2,
             "ubuntu": 2
           },
           "VulnerabilityID": "CVE-2026-95210"
-        },
-        {
-          "CweIDs": [
-            "CWE-476"
-          ],
-          "DataSource": {
-            "ID": "debian",
-            "Name": "Debian Security Tracker",
-            "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
-          },
-          "Description": "The certificate authentication info handling in gnutls from 2.5.9 up to 3.8.13 does not reset the certificate count and list pointer when re-allocation of raw_certificate_list fails, which allows remote attackers to cause a denial of service for a peer under heap pressure.",
-          "Fingerprint": "sha256:fce1d5582e69112a0503e7a3f4e7e00d961b3a69a51b4925d36fe69866af5fe6",
-          "InstalledVersion": "3.7.9-2+deb12u7",
-          "LastModifiedDate": "2026-11-23T16:06:05.54Z",
-          "Layer": {
-            "DiffID": "sha256:1d69a5fd31932841d7825ef4780c06f008eea65aaa9f3110fe09d5832ed5c7d8",
-            "Digest": "sha256:dbaa5c62f0ed2acebf15ba5fc565cb938c8495c0b77e1acfab05f5a7354ab1a9"
-          },
-          "PkgID": "libgnutls30@3.7.9-2+deb12u7",
-          "PkgIdentifier": {
-            "PURL": "pkg:deb/debian/libgnutls30@3.7.9-2%2Bdeb12u7?arch=amd64\u0026distro=debian-12.15",
-            "UID": "1825cdc4e3258ffb"
-          },
-          "PkgName": "libgnutls30",
-          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-127039",
-          "PublishedDate": "2026-11-19T00:17:41.443Z",
-          "References": [
-            "https://gitlab.com/gnutls/gnutls/-/work_items/1863",
-            "https://gnutls.org/security-new.html"
-          ],
-          "Severity": "UNKNOWN",
-          "Status": "fix_deferred",
-          "Title": "The certificate authentication info handling in gnutls from 2.5.9 up t ...",
-          "VulnerabilityID": "CVE-2026-127039"
-        },
-        {
-          "CweIDs": [
-            "CWE-476"
-          ],
-          "DataSource": {
-            "ID": "debian",
-            "Name": "Debian Security Tracker",
-            "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
-          },
-          "Description": "The RSA-PSK ClientKeyExchange handler in gnutls before 3.8.14 does not return after detecting a memory allocation failure when copying the PSK username, which allows remote attackers to cause a denial of service for a peer under heap pressure.",
-          "Fingerprint": "sha256:968198862a7b428f44a93dab8945fadae3a8c2697c481a90b7a4c0460f962635",
-          "InstalledVersion": "3.7.9-2+deb12u7",
-          "LastModifiedDate": "2026-11-23T16:06:05.54Z",
-          "Layer": {
-            "DiffID": "sha256:1d69a5fd31932841d7825ef4780c06f008eea65aaa9f3110fe09d5832ed5c7d8",
-            "Digest": "sha256:dbaa5c62f0ed2acebf15ba5fc565cb938c8495c0b77e1acfab05f5a7354ab1a9"
-          },
-          "PkgID": "libgnutls30@3.7.9-2+deb12u7",
-          "PkgIdentifier": {
-            "PURL": "pkg:deb/debian/libgnutls30@3.7.9-2%2Bdeb12u7?arch=amd64\u0026distro=debian-12.15",
-            "UID": "1825cdc4e3258ffb"
-          },
-          "PkgName": "libgnutls30",
-          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-127040",
-          "PublishedDate": "2026-11-19T00:17:41.597Z",
-          "References": [
-            "https://gitlab.com/gnutls/gnutls/-/work_items/1868",
-            "https://gnutls.org/security-new.html"
-          ],
-          "Severity": "UNKNOWN",
-          "Status": "fix_deferred",
-          "Title": "The RSA-PSK ClientKeyExchange handler in gnutls before 3.8.14 does not ...",
-          "VulnerabilityID": "CVE-2026-127040"
-        },
-        {
-          "CweIDs": [
-            "CWE-415"
-          ],
-          "DataSource": {
-            "ID": "debian",
-            "Name": "Debian Security Tracker",
-            "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
-          },
-          "Description": "A double free in the X.509 name constraints enforcement of GnuTLS 3.8.13 on all platforms allows a remote attacker to cause a denial of service (application crash) via a certificate chain containing a NameConstraints extension processed while the application is under memory pressure. When an already populated name constraints object is reinitialized, previously freed list pointers are not cleared, so a memory allocation failure precisely at reinitialization leaves a dangling pointer that is freed again during a later cleanup.",
-          "Fingerprint": "sha256:a912994178ea2dbf56a908cd6e8833bb43bfa7f951e0da072eb75eaa53d3479b",
-          "InstalledVersion": "3.7.9-2+deb12u7",
-          "LastModifiedDate": "2026-11-23T16:06:05.54Z",
-          "Layer": {
-            "DiffID": "sha256:1d69a5fd31932841d7825ef4780c06f008eea65aaa9f3110fe09d5832ed5c7d8",
-            "Digest": "sha256:dbaa5c62f0ed2acebf15ba5fc565cb938c8495c0b77e1acfab05f5a7354ab1a9"
-          },
-          "PkgID": "libgnutls30@3.7.9-2+deb12u7",
-          "PkgIdentifier": {
-            "PURL": "pkg:deb/debian/libgnutls30@3.7.9-2%2Bdeb12u7?arch=amd64\u0026distro=debian-12.15",
-            "UID": "1825cdc4e3258ffb"
-          },
-          "PkgName": "libgnutls30",
-          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-127231",
-          "PublishedDate": "2026-11-19T00:17:41.717Z",
-          "References": [
-            "https://gitlab.com/gnutls/gnutls/-/work_items/1906",
-            "https://gnutls.org/security-new.html"
-          ],
-          "Severity": "UNKNOWN",
-          "Status": "fix_deferred",
-          "Title": "A double free in the X.509 name constraints enforcement of GnuTLS 3.8. ...",
-          "VulnerabilityID": "CVE-2026-127231"
         },
         {
           "CVSS": {
@@ -181217,14 +181239,18 @@
           "VulnerabilityID": "CVE-2023-31486"
         },
         {
+          "CweIDs": [
+            "CWE-918"
+          ],
           "DataSource": {
             "ID": "debian",
             "Name": "Debian Security Tracker",
             "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
           },
-          "Description": "Perl's libnet distribution (Net::FTP) that allows a malicious FTP server to redirect a client's passive-mode data connection to an arbitrary third-party host Net::FTP Perl module is shipped in src:perl https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12 (v3.17)",
+          "Description": "Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.\n\nThe pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.\n\nA malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.",
           "Fingerprint": "sha256:1bb93a523db10f0d9a2929a53805546a79dd8b5fac595d034ff64bebfea3928a",
           "InstalledVersion": "5.36.0-7+deb12u3",
+          "LastModifiedDate": "2026-11-29T23:17:02.033Z",
           "Layer": {
             "DiffID": "sha256:bc9ca4465f5decda38abd083678d73c7ead1d70e8c28cac35e6a44d66c605b6c",
             "Digest": "sha256:73a2753d9b9a9426901f214248ddedfc8e768aeb1b051cb4fdf719393d4af8bb"
@@ -181236,6 +181262,11 @@
           },
           "PkgName": "libperl5.36",
           "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-40558",
+          "PublishedDate": "2026-11-29T23:17:02.033Z",
+          "References": [
+            "https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch",
+            "https://metacpan.org/release/SHAY/libnet-3.17/changes"
+          ],
           "Severity": "UNKNOWN",
           "Status": "affected",
           "Title": "CVE-2026-40558",
@@ -250607,7 +250638,7 @@
             "alma": 3,
             "azure": 4,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 3,
             "rocky": 3,
             "ubuntu": 3
@@ -252731,7 +252762,7 @@
             "amazon": 3,
             "azure": 4,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 3,
             "rocky": 2,
             "ubuntu": 4
@@ -252912,7 +252943,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 3,
             "rocky": 3,
             "ubuntu": 3
@@ -252995,7 +253026,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 4,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -253293,7 +253324,7 @@
           "VendorSeverity": {
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 2
           },
@@ -253427,7 +253458,7 @@
             "alma": 3,
             "azure": 4,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 3,
             "rocky": 3,
             "ubuntu": 3
@@ -253551,7 +253582,7 @@
             "alma": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 3,
             "rocky": 3,
             "ubuntu": 4
@@ -254705,7 +254736,7 @@
             "azure": 3,
             "bottlerocket": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 4,
             "redhat": 3,
             "ubuntu": 4
           },
@@ -254904,7 +254935,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 3,
             "ubuntu": 4
           },
@@ -255242,7 +255273,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 3,
             "rocky": 3,
             "ubuntu": 3
@@ -255324,7 +255355,7 @@
           "VendorSeverity": {
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 3,
             "ubuntu": 2
           },
@@ -259962,7 +259993,7 @@
           ],
           "VendorSeverity": {
             "azure": 2,
-            "photon": 2,
+            "photon": 3,
             "ubuntu": 3
           },
           "VulnerabilityID": "CVE-2026-98257"
@@ -260763,7 +260794,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 3,
             "rocky": 3,
             "ubuntu": 3
@@ -260921,7 +260952,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -261069,7 +261100,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 3,
             "rocky": 3,
             "ubuntu": 2
@@ -263690,6 +263721,7 @@
           "Title": "kernel: kernel: Information disclosure via improper ASID allocation in KVM SVM",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 2
           },
@@ -263742,6 +263774,7 @@
           "Title": "kernel: kernel: Denial of Service via oversized SUNRPC GSS proxy token",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 4
           },
@@ -263846,6 +263879,7 @@
           "Title": "kernel: kernel: Denial of Service via concurrent session slot replays in nfsd",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 4,
             "redhat": 3,
             "ubuntu": 4
           },
@@ -263949,6 +263983,7 @@
           "Title": "kernel: kernel: out-of-bounds memory write in SMB Direct via buffer length underflow",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -264000,6 +264035,7 @@
           "Title": "kernel: kernel: ksmbd: Denial of Service via out-of-bounds write during directory name conversion",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -264104,6 +264140,7 @@
           "Title": "kernel: kernel: Use-after-free in OverlayFS during directory copy-up",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -264154,6 +264191,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in NVMe target authentication",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 4
           },
@@ -264206,6 +264244,7 @@
           "Title": "kernel: kernel: rtl8723bs: memory corruption via crafted protected Wi-Fi frames",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -264257,6 +264296,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free during MPTCP request socket cloning",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 4
           },
@@ -264308,6 +264348,7 @@
           "Title": "kernel: kernel: Use-after-free in KVM PowerPC Book3S HV via virtual-mode HPT hypercalls",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -264567,6 +264608,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in SCTP socket migration",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -264619,7 +264661,7 @@
           "Title": "kernel: kernel: Ceph: out-of-bounds write via oversized inline data",
           "VendorSeverity": {
             "azure": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 3,
             "ubuntu": 4
           },
@@ -264672,6 +264714,7 @@
           "Title": "kernel: kernel: hypervisor memory corruption via AMD IOMMU device table out-of-bounds read",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -264723,6 +264766,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in MPTCP endpoint listeners",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 2
           },
@@ -264771,6 +264815,7 @@
           "Status": "affected",
           "Title": "kernel: kernel: Use-after-free in MPTCP via TCP Fast Open on MP_JOIN subflows",
           "VendorSeverity": {
+            "photon": 4,
             "redhat": 3,
             "ubuntu": 2
           },
@@ -264823,6 +264868,7 @@
           "Title": "kernel: kernel: Memory corruption via integer truncation during TLB range flushing",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -264966,6 +265012,7 @@
           "Title": "kernel: kernel: Out-of-bounds write in GUP-fast via zero page count",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 2
           },
@@ -265114,6 +265161,7 @@
           "Title": "kernel: kernel: privilege escalation via missing TLB flush in khugepaged",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -265217,6 +265265,7 @@
           "Title": "kernel: kernel: Denial of Service via unterminated iSCSI session identifier",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -265269,6 +265318,7 @@
           "Title": "kernel: kernel: sctp: Denial of Service via missing chunk padding check in sctp_init_cause()",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 3
           },
@@ -265321,6 +265371,7 @@
           "Title": "kernel: kernel: Out-of-bounds write via oversized 9p virtio mount tag",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 3,
             "ubuntu": 1
           },
@@ -265508,7 +265559,7 @@
             "amazon": 3,
             "azure": 4,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 3,
             "rocky": 2,
             "ubuntu": 3
@@ -324670,7 +324721,7 @@
           ],
           "VendorSeverity": {
             "azure": 2,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -324964,7 +325015,7 @@
             "azure": 2,
             "bottlerocket": 2,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -325989,7 +326040,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "rocky": 3,
             "ubuntu": 1
@@ -326229,7 +326280,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -326939,7 +326990,7 @@
           "VendorSeverity": {
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -327644,7 +327695,7 @@
           ],
           "VendorSeverity": {
             "oracle-oval": 3,
-            "photon": 1,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -328090,7 +328141,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -328918,7 +328969,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -329065,7 +329116,7 @@
           "Status": "affected",
           "Title": "kernel: minix: avoid overflow in bitmap block count calculation",
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -330062,7 +330113,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -330140,7 +330191,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -330293,7 +330344,7 @@
             "amazon": 3,
             "bottlerocket": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -332191,7 +332242,7 @@
             "azure": 2,
             "bottlerocket": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -332810,7 +332861,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "oracle-oval": 3,
-            "photon": 1,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -333621,7 +333672,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -335052,7 +335103,7 @@
           "Title": "kernel: s390/vfio_ccw: Ensure first IDAW remains constant",
           "VendorSeverity": {
             "azure": 2,
-            "photon": 1,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -335120,7 +335171,7 @@
           "Title": "kernel: s390/vfio_ccw: Limit the number of channel program segments",
           "VendorSeverity": {
             "azure": 2,
-            "photon": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -335185,7 +335236,7 @@
           "Status": "affected",
           "Title": "kernel: mmc: atmel-mci: Fix use-after-free in atmci_remove due to race condition",
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -335260,7 +335311,7 @@
           "VendorSeverity": {
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -336045,7 +336096,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "azure": 4,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -336551,7 +336602,7 @@
           ],
           "VendorSeverity": {
             "azure": 4,
-            "photon": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -336769,7 +336820,7 @@
           "Title": "kernel: s390/dasd: Fix undersized format-check buffer",
           "VendorSeverity": {
             "azure": 2,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -339208,7 +339259,7 @@
           ],
           "VendorSeverity": {
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -339451,7 +339502,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -339839,7 +339890,7 @@
           ],
           "VendorSeverity": {
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -339912,7 +339963,7 @@
           ],
           "VendorSeverity": {
             "azure": 2,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -340068,7 +340119,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -340300,7 +340351,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -340850,7 +340901,7 @@
           "VendorSeverity": {
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -341094,7 +341145,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -341244,7 +341295,7 @@
             "DLA-4841-1"
           ],
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -341863,7 +341914,7 @@
           "VendorSeverity": {
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -341940,7 +341991,7 @@
             "DLA-4841-1"
           ],
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -342017,7 +342068,7 @@
             "DLA-4841-1"
           ],
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -342496,7 +342547,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 4
           },
@@ -342682,7 +342733,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -342764,7 +342815,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -342924,7 +342975,7 @@
             "DLA-4841-1"
           ],
           "VendorSeverity": {
-            "photon": 4,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -343247,7 +343298,7 @@
           ],
           "VendorSeverity": {
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -343718,7 +343769,7 @@
             "DLA-4841-1"
           ],
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -343800,7 +343851,7 @@
           "VendorSeverity": {
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -344356,7 +344407,7 @@
           "VendorSeverity": {
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -344437,7 +344488,7 @@
           "VendorSeverity": {
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -344597,7 +344648,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -344763,7 +344814,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -344845,7 +344896,7 @@
             "amazon": 3,
             "azure": 4,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -345092,7 +345143,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -345252,7 +345303,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -345505,7 +345556,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -345588,7 +345639,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -346223,7 +346274,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -346459,7 +346510,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -346618,7 +346669,7 @@
           "VendorSeverity": {
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -346773,7 +346824,7 @@
           ],
           "VendorSeverity": {
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -346850,7 +346901,7 @@
             "DLA-4841-1"
           ],
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -347013,7 +347064,7 @@
           "VendorSeverity": {
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -347091,7 +347142,7 @@
           ],
           "VendorSeverity": {
             "azure": 1,
-            "photon": 1,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -347168,7 +347219,7 @@
             "DLA-4841-1"
           ],
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -347405,7 +347456,7 @@
             "DLA-4841-1"
           ],
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -347647,7 +347698,7 @@
           ],
           "VendorSeverity": {
             "amazon": 3,
-            "photon": 1,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -347963,7 +348014,7 @@
           ],
           "VendorSeverity": {
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -348122,7 +348173,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -348200,7 +348251,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -348347,7 +348398,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -348505,7 +348556,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -348665,7 +348716,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 1,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -348748,7 +348799,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -348908,7 +348959,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -348990,7 +349041,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 4
           },
@@ -349069,7 +349120,7 @@
           ],
           "VendorSeverity": {
             "azure": 2,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -349225,7 +349276,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -349309,7 +349360,7 @@
             "DLA-4906-1"
           ],
           "VendorSeverity": {
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -349397,7 +349448,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -349556,7 +349607,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -349725,7 +349776,7 @@
           "VendorSeverity": {
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -350218,7 +350269,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -350300,7 +350351,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -350382,7 +350433,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -350471,7 +350522,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -350712,7 +350763,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "oracle-oval": 3,
-            "photon": 3,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -350951,7 +351002,7 @@
             "DLA-4841-1"
           ],
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -351552,7 +351603,7 @@
             "DLA-4841-1"
           ],
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -351632,7 +351683,7 @@
             "DLA-4906-1"
           ],
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -407040,7 +407091,7 @@
             "azure": 4,
             "bottlerocket": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -408218,7 +408269,7 @@
           "VendorSeverity": {
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 1,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -409646,7 +409697,7 @@
             "azure": 2,
             "bottlerocket": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -410214,7 +410265,7 @@
             "azure": 4,
             "bottlerocket": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -410370,7 +410421,7 @@
           "Title": "kernel: swiotlb: use the adjusted address for the highmem page lookup",
           "VendorSeverity": {
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -411500,7 +411551,7 @@
           ],
           "VendorSeverity": {
             "azure": 4,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 4
           },
@@ -411573,7 +411624,7 @@
           ],
           "VendorSeverity": {
             "azure": 4,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -411890,7 +411941,7 @@
           "VendorSeverity": {
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -412780,7 +412831,7 @@
           ],
           "VendorSeverity": {
             "azure": 4,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -413492,7 +413543,7 @@
           "VendorSeverity": {
             "azure": 4,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -413695,7 +413746,7 @@
           "VendorSeverity": {
             "azure": 4,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -414819,7 +414870,7 @@
             "azure": 3,
             "bottlerocket": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -416102,7 +416153,7 @@
           "Title": "kernel: net: iptunnel: fix stale transport header during tunnel decapsulation",
           "VendorSeverity": {
             "amazon": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -416694,7 +416745,7 @@
           "VendorSeverity": {
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -417310,7 +417361,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "azure": 2,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -417606,7 +417657,7 @@
             "azure": 2,
             "bottlerocket": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -418065,7 +418116,7 @@
           "Status": "fixed",
           "Title": "kernel: RISC-V: KVM: Synchronize hrtimer callback during teardown",
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -419114,7 +419165,7 @@
           "VendorSeverity": {
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 1,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -446550,6 +446601,7 @@
           "Title": "kernel: kernel: Denial of Service via out-of-bounds access in KVM MMU page walker",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 4
           },
@@ -446654,6 +446706,7 @@
           "Title": "kernel: kernel: Denial of Service via invalid nested processor state in KVM nSVM",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -447321,6 +447374,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "azure": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -447529,6 +447583,7 @@
           "Title": "kernel: kernel: Denial of Service via integer wrap in SMB1 extended attribute parsing",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -447723,6 +447778,7 @@
           "Title": "kernel: kernel: Denial of Service via oversized UNC mount path in SMB client",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -447774,6 +447830,7 @@
           "Title": "kernel: kernel: heap out-of-bounds write in XFS during log recovery",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -447878,6 +447935,7 @@
           "Title": "kernel: kernel: Heap buffer overflow via crafted XFS filesystem image",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -447930,6 +447988,7 @@
           "Title": "kernel: kernel: xfs: out-of-bounds write via crafted attribute length",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -448188,6 +448247,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in OverlayFS",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -448293,6 +448353,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -448501,6 +448562,7 @@
           "Title": "kernel: kernel: Denial of service via use-after-free race condition in ocfs2",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -448553,6 +448615,7 @@
           "Title": "kernel: kernel: Denial of Service via crafted OCFS2 image mount",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -448658,6 +448721,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in OCFS2 DLM lock conversion",
           "VendorSeverity": {
             "azure": 1,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -448710,6 +448774,7 @@
           "Title": "kernel: kernel: Denial of Service via race condition in OCFS2 distributed lock manager",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -448965,6 +449030,7 @@
           "Title": "kernel: kernel: ufs: out-of-bounds memory access via crafted filesystem image",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -449520,6 +449586,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in the i.MX JPEG driver",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -449880,6 +449947,7 @@
           "Title": "kernel: kernel: Denial of service via use-after-free in ALSA emux soundfont handling",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -450380,6 +450448,7 @@
           "Status": "affected",
           "Title": "kernel: kernel: Denial of Service via use-after-free in hugetlb",
           "VendorSeverity": {
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -450432,6 +450501,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free race condition in hugetlb",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -450536,6 +450606,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in HackRF driver",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -450691,6 +450762,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in lockd",
           "VendorSeverity": {
             "azure": 1,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -450794,6 +450866,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in NVMe-oF Fibre Channel target",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -451045,6 +451118,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in write_gssp()",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -451452,6 +451526,7 @@
           "Title": "kernel: kernel: Denial of Service in ksmbd via use-after-free during directory enumeration",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 4
           },
@@ -451704,6 +451779,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in cls_flower",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -451860,6 +451936,7 @@
           "Title": "kernel: kernel: Denial of Service via NULL pointer dereference in SMB client",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -452167,6 +452244,7 @@
           "Title": "kernel: kernel: ksmbd: Denial of service via race condition during concurrent directory operations",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -452616,6 +452694,7 @@
           "Title": "kernel: kernel: Information disclosure in f2fs via crafted checkpoint bitmaps",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -452715,6 +452794,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free during SCTP socket migration",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -452916,6 +452996,7 @@
           "Title": "kernel: kernel: batman-adv: network traffic misrouting via uncleared roaming state",
           "VendorSeverity": {
             "azure": 4,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -453120,6 +453201,7 @@
           "Status": "affected",
           "Title": "kernel: kernel: Denial of service via crafted UDF filesystem image",
           "VendorSeverity": {
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -453172,6 +453254,7 @@
           "Title": "kernel: kernel: udf: File system corruption via improper free-space extent handling",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -453380,6 +453463,7 @@
           "Title": "kernel: kernel: Denial of Service via out-of-bounds memory access in ALSA usx2y driver",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -453432,6 +453516,7 @@
           "Title": "kernel: kernel: Denial of Service via capture buffer overrun in ALSA Line 6 driver",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -453640,6 +453725,7 @@
           "Title": "kernel: kernel: Information disclosure in NVMe target via ANA log page request",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -454150,6 +454236,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in KSM swap-in",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -454253,6 +454340,7 @@
           "Status": "affected",
           "Title": "kernel: kernel: Data loss via memory range truncation on 32-bit systems",
           "VendorSeverity": {
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -454409,6 +454497,7 @@
           "Title": "kernel: kernel: Denial of Service via invalid user pointer range in MMU notifier",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -454558,6 +454647,7 @@
           "Status": "affected",
           "Title": "kernel: kernel: Denial of Service via race condition between file truncation and PMD zapping",
           "VendorSeverity": {
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -454714,6 +454804,7 @@
           "Title": "kernel: kernel: Denial of service via use-after-free in CAN subsystem during namespace migration",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -454816,6 +454907,7 @@
           "Title": "kernel: kernel: Buffer overflow via invalid CAN XL frames on non-CAN XL devices",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 2
           },
@@ -454916,6 +455008,7 @@
           "Title": "kernel: kernel: Denial of Service via improper socket reference count memory ordering",
           "VendorSeverity": {
             "amazon": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 4
           },
@@ -454968,6 +455061,7 @@
           "Title": "kernel: kernel: Denial of Service via integer overflow in XFS pNFS block reservation",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -455020,6 +455114,7 @@
           "Title": "kernel: kernel: data corruption via premature block reclamation in XFS pNFS",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 4,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -455226,6 +455321,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in virtio-iommu probe failure",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -455278,6 +455374,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in sch_qfq",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -455330,6 +455427,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in OCFS2 lock callbacks",
           "VendorSeverity": {
             "azure": 4,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -456196,6 +456294,7 @@
           "Status": "affected",
           "Title": "kernel: kernel: Denial of Service via optlen corruption in cipso_v4_delopt",
           "VendorSeverity": {
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -456298,6 +456397,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free during file fault cleanup",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -456504,6 +456604,7 @@
           "Title": "kernel: kernel: Denial of Service via race condition in MGLRU page table walks",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -456758,6 +456859,7 @@
           "Title": "kernel: kernel: atl1c: Denial of Service via oversized network frames",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -457068,6 +457170,7 @@
           "Title": "kernel: kernel: batman-adv: Denial of Service via invalid roaming flags in translation tables",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -457120,6 +457223,7 @@
           "Title": "kernel: kernel: batman-adv: Denial of Service via race condition during mesh teardown",
           "VendorSeverity": {
             "azure": 4,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -457480,6 +457584,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free during DRM device unbind",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -457889,6 +457994,7 @@
           "Title": "kernel: kernel: Security bypass in Bluetooth L2CAP via premature connection response",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 1
           },
@@ -457941,6 +458047,7 @@
           "Title": "kernel: kernel: security bypass via improper state validation in Bluetooth L2CAP",
           "VendorSeverity": {
             "azure": 3,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -458143,6 +458250,7 @@
           "Title": "kernel: kernel: Denial of Service via use-after-free in io_uring worker cancellation",
           "VendorSeverity": {
             "azure": 2,
+            "photon": 3,
             "redhat": 2,
             "ubuntu": 3
           },
@@ -466896,7 +467004,7 @@
             "amazon": 3,
             "bottlerocket": 1,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 1,
             "ubuntu": 1
           },
@@ -467652,7 +467760,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 1,
             "ubuntu": 1
           },
@@ -469556,7 +469664,7 @@
           ],
           "VendorSeverity": {
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 1,
             "ubuntu": 1
           },
@@ -469789,7 +469897,7 @@
           ],
           "VendorSeverity": {
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 1,
             "ubuntu": 2
           },
@@ -470500,7 +470608,7 @@
             "amazon": 3,
             "azure": 1,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 1,
             "ubuntu": 2
           },
@@ -470735,7 +470843,7 @@
             "amazon": 3,
             "azure": 1,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 1,
             "ubuntu": 2
           },
@@ -471037,7 +471145,7 @@
             "DLA-4841-1"
           ],
           "VendorSeverity": {
-            "photon": 2,
+            "photon": 3,
             "redhat": 1,
             "ubuntu": 1
           },
@@ -471352,7 +471460,7 @@
             "amazon": 3,
             "azure": 3,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 1,
             "ubuntu": 2
           },
@@ -471515,7 +471623,7 @@
             "amazon": 3,
             "azure": 2,
             "oracle-oval": 3,
-            "photon": 2,
+            "photon": 3,
             "redhat": 1,
             "ubuntu": 1
           },
@@ -490444,7 +490552,7 @@
           "VendorSeverity": {
             "amazon": 3,
             "azure": 2,
-            "photon": 2,
+            "photon": 3,
             "redhat": 1,
             "ubuntu": 2
           },
@@ -502730,14 +502838,18 @@
           "VulnerabilityID": "CVE-2023-31486"
         },
         {
+          "CweIDs": [
+            "CWE-918"
+          ],
           "DataSource": {
             "ID": "debian",
             "Name": "Debian Security Tracker",
             "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
           },
-          "Description": "Perl's libnet distribution (Net::FTP) that allows a malicious FTP server to redirect a client's passive-mode data connection to an arbitrary third-party host Net::FTP Perl module is shipped in src:perl https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12 (v3.17)",
+          "Description": "Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.\n\nThe pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.\n\nA malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.",
           "Fingerprint": "sha256:22365c52c458ec868b2f1135621a84cec14844ad725b1323be0642d21feede1a",
           "InstalledVersion": "5.36.0-7+deb12u3",
+          "LastModifiedDate": "2026-11-29T23:17:02.033Z",
           "Layer": {
             "DiffID": "sha256:bc9ca4465f5decda38abd083678d73c7ead1d70e8c28cac35e6a44d66c605b6c",
             "Digest": "sha256:73a2753d9b9a9426901f214248ddedfc8e768aeb1b051cb4fdf719393d4af8bb"
@@ -502749,6 +502861,11 @@
           },
           "PkgName": "perl",
           "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-40558",
+          "PublishedDate": "2026-11-29T23:17:02.033Z",
+          "References": [
+            "https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch",
+            "https://metacpan.org/release/SHAY/libnet-3.17/changes"
+          ],
           "Severity": "UNKNOWN",
           "Status": "affected",
           "Title": "CVE-2026-40558",
@@ -503906,14 +504023,18 @@
           "VulnerabilityID": "CVE-2023-31486"
         },
         {
+          "CweIDs": [
+            "CWE-918"
+          ],
           "DataSource": {
             "ID": "debian",
             "Name": "Debian Security Tracker",
             "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
           },
-          "Description": "Perl's libnet distribution (Net::FTP) that allows a malicious FTP server to redirect a client's passive-mode data connection to an arbitrary third-party host Net::FTP Perl module is shipped in src:perl https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12 (v3.17)",
+          "Description": "Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.\n\nThe pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.\n\nA malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.",
           "Fingerprint": "sha256:29bece0224af907b2f0309c41e09c9f458e33393ef54393ee72c3a6624552693",
           "InstalledVersion": "5.36.0-7+deb12u3",
+          "LastModifiedDate": "2026-11-29T23:17:02.033Z",
           "Layer": {
             "DiffID": "sha256:1d69a5fd31932841d7825ef4780c06f008eea65aaa9f3110fe09d5832ed5c7d8",
             "Digest": "sha256:dbaa5c62f0ed2acebf15ba5fc565cb938c8495c0b77e1acfab05f5a7354ab1a9"
@@ -503925,6 +504046,11 @@
           },
           "PkgName": "perl-base",
           "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-40558",
+          "PublishedDate": "2026-11-29T23:17:02.033Z",
+          "References": [
+            "https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch",
+            "https://metacpan.org/release/SHAY/libnet-3.17/changes"
+          ],
           "Severity": "UNKNOWN",
           "Status": "affected",
           "Title": "CVE-2026-40558",
@@ -505082,14 +505208,18 @@
           "VulnerabilityID": "CVE-2023-31486"
         },
         {
+          "CweIDs": [
+            "CWE-918"
+          ],
           "DataSource": {
             "ID": "debian",
             "Name": "Debian Security Tracker",
             "URL": "https://salsa.debian.org/security-tracker-team/security-tracker"
           },
-          "Description": "Perl's libnet distribution (Net::FTP) that allows a malicious FTP server to redirect a client's passive-mode data connection to an arbitrary third-party host Net::FTP Perl module is shipped in src:perl https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12 (v3.17)",
+          "Description": "Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.\n\nThe pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.\n\nA malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.",
           "Fingerprint": "sha256:15904f4cfce1b226f2a13352561ac19da7dd8d2cef987c8b423bee10d550b76d",
           "InstalledVersion": "5.36.0-7+deb12u3",
+          "LastModifiedDate": "2026-11-29T23:17:02.033Z",
           "Layer": {
             "DiffID": "sha256:bc9ca4465f5decda38abd083678d73c7ead1d70e8c28cac35e6a44d66c605b6c",
             "Digest": "sha256:73a2753d9b9a9426901f214248ddedfc8e768aeb1b051cb4fdf719393d4af8bb"
@@ -505101,6 +505231,11 @@
           },
           "PkgName": "perl-modules-5.36",
           "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-40558",
+          "PublishedDate": "2026-11-29T23:17:02.033Z",
+          "References": [
+            "https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch",
+            "https://metacpan.org/release/SHAY/libnet-3.17/changes"
+          ],
           "Severity": "UNKNOWN",
           "Status": "affected",
           "Title": "CVE-2026-40558",
@@ -511928,6 +512063,7 @@
           },
           "Description": "zlib 1.2.11 through 1.3.2 contains a heap buffer overflow: after an underlying write() fails, gz_write() returns without resetting strm.next_in, leaving it pointed at the caller's buffer. A later gz* write call then derives a position from the stale pointer and writes past a heap allocation; any write() failure reaches it, including EPIPE on a blocking descriptor, and in versions before 1.3.1.2 the failed write must be followed by a gzclearerr() call.",
           "Fingerprint": "sha256:ce302490d3303f040b52edf3b15a958efe91b4dbfd62b14bec06b2501b55428f",
+          "FixedVersion": "1:1.2.13.dfsg-1+deb12u1",
           "InstalledVersion": "1:1.2.13.dfsg-1",
           "LastModifiedDate": "2026-11-13T15:17:56.49Z",
           "Layer": {
@@ -511954,8 +512090,11 @@
             "https://www.vulncheck.com/advisories/zlib-1.3.1.2-through-1.3.2-heap-buffer-overflow-via-gz-vacate"
           ],
           "Severity": "HIGH",
-          "Status": "affected",
+          "Status": "fixed",
           "Title": "zlib: zlib: Heap buffer overflow in gz_vacate() allows arbitrary code execution",
+          "VendorIDs": [
+            "DLA-4951-1"
+          ],
           "VendorSeverity": {
             "azure": 3,
             "redhat": 3,
@@ -511988,6 +512127,7 @@
           },
           "Description": "zlib before 1.3.2 allows CPU consumption via crc32_combine64 and crc32_combine_gen64 because x2nmodp can do right shifts within a loop that has no termination condition.",
           "Fingerprint": "sha256:2b70369720de94e26c25bcf7c95c3bd074d77cc1382254418d991937286efefb",
+          "FixedVersion": "1:1.2.13.dfsg-1+deb12u1",
           "InstalledVersion": "1:1.2.13.dfsg-1",
           "LastModifiedDate": "2026-06-17T10:26:47.357Z",
           "Layer": {
@@ -512018,8 +512158,11 @@
           ],
           "Severity": "MEDIUM",
           "SeveritySource": "nvd",
-          "Status": "affected",
+          "Status": "fixed",
           "Title": "zlib: zlib: Denial of Service via infinite loop in CRC32 combine functions",
+          "VendorIDs": [
+            "DLA-4951-1"
+          ],
           "VendorSeverity": {
             "amazon": 1,
             "azure": 1,
@@ -512135,6 +512278,7 @@
           },
           "Description": "zlib 1.2.11 through 1.3.2 contains a heap buffer overflow: after an underlying write() fails, gz_write() returns without resetting strm.next_in, leaving it pointed at the caller's buffer. A later gz* write call then derives a position from the stale pointer and writes past a heap allocation; any write() failure reaches it, including EPIPE on a blocking descriptor, and in versions before 1.3.1.2 the failed write must be followed by a gzclearerr() call.",
           "Fingerprint": "sha256:b7d7410d8c540a82282478ed975ffa7e8aa3f67ad1b6559601cab4c41efa8396",
+          "FixedVersion": "1:1.2.13.dfsg-1+deb12u1",
           "InstalledVersion": "1:1.2.13.dfsg-1",
           "LastModifiedDate": "2026-11-13T15:17:56.49Z",
           "Layer": {
@@ -512161,8 +512305,11 @@
             "https://www.vulncheck.com/advisories/zlib-1.3.1.2-through-1.3.2-heap-buffer-overflow-via-gz-vacate"
           ],
           "Severity": "HIGH",
-          "Status": "affected",
+          "Status": "fixed",
           "Title": "zlib: zlib: Heap buffer overflow in gz_vacate() allows arbitrary code execution",
+          "VendorIDs": [
+            "DLA-4951-1"
+          ],
           "VendorSeverity": {
             "azure": 3,
             "redhat": 3,
@@ -512195,6 +512342,7 @@
           },
           "Description": "zlib before 1.3.2 allows CPU consumption via crc32_combine64 and crc32_combine_gen64 because x2nmodp can do right shifts within a loop that has no termination condition.",
           "Fingerprint": "sha256:5ee48d4c90655a60408e863a96e8e16e3c7d150295b9dea7a1e52b10ad134de8",
+          "FixedVersion": "1:1.2.13.dfsg-1+deb12u1",
           "InstalledVersion": "1:1.2.13.dfsg-1",
           "LastModifiedDate": "2026-06-17T10:26:47.357Z",
           "Layer": {
@@ -512225,8 +512373,11 @@
           ],
           "Severity": "MEDIUM",
           "SeveritySource": "nvd",
-          "Status": "affected",
+          "Status": "fixed",
           "Title": "zlib: zlib: Denial of Service via infinite loop in CRC32 combine functions",
+          "VendorIDs": [
+            "DLA-4951-1"
+          ],
           "VendorSeverity": {
             "amazon": 1,
             "azure": 1,
