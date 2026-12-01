@@ -1,6 +1,6 @@
 # factory SBOM quality
 
-Collection status: `collected`; collected at `2026-11-30T02:27:59Z`.
+Collection status: `collected`; collected at `2026-12-01T02:34:40Z`.
 
 Overall quality: **Excellent**, **91/100** across **1008 packages**.
 
