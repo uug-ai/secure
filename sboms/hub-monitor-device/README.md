@@ -1,6 +1,6 @@
 # hub-monitor-device SBOM quality
 
-Collection status: `collected`; collected at `2026-12-01T02:34:40Z`.
+Collection status: `collected`; collected at `2026-12-02T02:35:09Z`.
 
 Overall quality: **Excellent**, **91/100** across **65 packages**.
 
