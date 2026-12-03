@@ -1,6 +1,6 @@
 # vault SBOM quality
 
-Collection status: `collected`; collected at `2026-12-02T02:35:09Z`.
+Collection status: `collected`; collected at `2026-12-03T02:36:16Z`.
 
 Overall quality: **Excellent**, **91/100** across **1222 packages**.
 
