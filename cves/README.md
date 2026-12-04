@@ -1,8 +1,8 @@
 # Critical and high vulnerability findings
 
-Generated at `2026-12-03T03:53:35Z` from the latest available Trivy container reports. Occurrences count every affected package record across scanned images; one advisory can therefore occur more than once in one or more repositories.
+Generated at `2026-12-04T03:48:25Z` from the latest available Trivy container reports. Occurrences count every affected package record across scanned images; one advisory can therefore occur more than once in one or more repositories.
 
-**614 unique findings**: 24 critical and 590 high, with 1384 total occurrences.
+**622 unique findings**: 24 critical and 598 high, with 1400 total occurrences.
 
 | Severity | Advisory | Occurrences | Fixable | Repositories | Packages |
 | --- | --- | ---: | ---: | --- | --- |
@@ -12,7 +12,7 @@ Generated at `2026-12-03T03:53:35Z` from the latest available Trivy container re
 | CRITICAL | [CVE-2026-8376](https://avd.aquasec.com/nvd/cve-2026-8376) | 4 | 4 | hub-pipeline-classifier | libperl5.36@5.36.0-7+deb12u3, perl-base@5.36.0-7+deb12u3, perl-modules-5.36@5.36.0-7+deb12u3, perl@5.36.0-7+deb12u3 |
 | CRITICAL | [CVE-2023-45853](https://avd.aquasec.com/nvd/cve-2023-45853) | 2 | 0 | hub-pipeline-classifier | zlib1g-dev@1:1.2.13.dfsg-1, zlib1g@1:1.2.13.dfsg-1 |
 | CRITICAL | [CVE-2026-111497](https://avd.aquasec.com/nvd/cve-2026-111497) | 2 | 2 | hub-pipeline-classifier | brotli@1.2.0, libbrotli1@1.0.9-2+b6 |
-| CRITICAL | [GHSA-6q48-6c7w-9gw2](https://github.com/advisories/GHSA-6q48-6c7w-9gw2) | 2 | 2 | hub-pipeline-classifier | certifi@2024.2.2, certifi@2026.6.17 |
+| CRITICAL | [CVE-2026-144304](https://avd.aquasec.com/nvd/cve-2026-144304) | 2 | 2 | hub-pipeline-classifier | certifi@2024.2.2, certifi@2026.6.17 |
 | CRITICAL | [CVE-2023-6879](https://avd.aquasec.com/nvd/cve-2023-6879) | 1 | 0 | hub-pipeline-classifier | libaom3@3.6.0-1+deb12u3 |
 | CRITICAL | [CVE-2025-32434](https://avd.aquasec.com/nvd/cve-2025-32434) | 1 | 1 | hub-pipeline-classifier | torch@2.2.2 |
 | CRITICAL | [CVE-2025-47917](https://avd.aquasec.com/nvd/cve-2025-47917) | 1 | 0 | hub-pipeline-classifier | libmbedcrypto7@2.28.3-1 |
@@ -58,6 +58,7 @@ Generated at `2026-12-03T03:53:35Z` from the latest available Trivy container re
 | HIGH | [CVE-2026-135738](https://avd.aquasec.com/nvd/cve-2026-135738) | 9 | 0 | hub-pipeline-classifier | ffmpeg@7:5.1.9-0+deb12u1, libavcodec59@7:5.1.9-0+deb12u1, libavdevice59@7:5.1.9-0+deb12u1, libavfilter8@7:5.1.9-0+deb12u1, libavformat59@7:5.1.9-0+deb12u1, libavutil57@7:5.1.9-0+deb12u1, libpostproc56@7:5.1.9-0+deb12u1, libswresample4@7:5.1.9-0+deb12u1, libswscale6@7:5.1.9-0+deb12u1 |
 | HIGH | [CVE-2026-135739](https://avd.aquasec.com/nvd/cve-2026-135739) | 9 | 0 | hub-pipeline-classifier | ffmpeg@7:5.1.9-0+deb12u1, libavcodec59@7:5.1.9-0+deb12u1, libavdevice59@7:5.1.9-0+deb12u1, libavfilter8@7:5.1.9-0+deb12u1, libavformat59@7:5.1.9-0+deb12u1, libavutil57@7:5.1.9-0+deb12u1, libpostproc56@7:5.1.9-0+deb12u1, libswresample4@7:5.1.9-0+deb12u1, libswscale6@7:5.1.9-0+deb12u1 |
 | HIGH | [CVE-2026-135740](https://avd.aquasec.com/nvd/cve-2026-135740) | 9 | 0 | hub-pipeline-classifier | ffmpeg@7:5.1.9-0+deb12u1, libavcodec59@7:5.1.9-0+deb12u1, libavdevice59@7:5.1.9-0+deb12u1, libavfilter8@7:5.1.9-0+deb12u1, libavformat59@7:5.1.9-0+deb12u1, libavutil57@7:5.1.9-0+deb12u1, libpostproc56@7:5.1.9-0+deb12u1, libswresample4@7:5.1.9-0+deb12u1, libswscale6@7:5.1.9-0+deb12u1 |
+| HIGH | [CVE-2026-135742](https://avd.aquasec.com/nvd/cve-2026-135742) | 9 | 0 | hub-pipeline-classifier | ffmpeg@7:5.1.9-0+deb12u1, libavcodec59@7:5.1.9-0+deb12u1, libavdevice59@7:5.1.9-0+deb12u1, libavfilter8@7:5.1.9-0+deb12u1, libavformat59@7:5.1.9-0+deb12u1, libavutil57@7:5.1.9-0+deb12u1, libpostproc56@7:5.1.9-0+deb12u1, libswresample4@7:5.1.9-0+deb12u1, libswscale6@7:5.1.9-0+deb12u1 |
 | HIGH | [CVE-2026-137907](https://avd.aquasec.com/nvd/cve-2026-137907) | 9 | 0 | hub-pipeline-classifier | ffmpeg@7:5.1.9-0+deb12u1, libavcodec59@7:5.1.9-0+deb12u1, libavdevice59@7:5.1.9-0+deb12u1, libavfilter8@7:5.1.9-0+deb12u1, libavformat59@7:5.1.9-0+deb12u1, libavutil57@7:5.1.9-0+deb12u1, libpostproc56@7:5.1.9-0+deb12u1, libswresample4@7:5.1.9-0+deb12u1, libswscale6@7:5.1.9-0+deb12u1 |
 | HIGH | [CVE-2026-52296](https://avd.aquasec.com/nvd/cve-2026-52296) | 9 | 0 | hub-pipeline-classifier | ffmpeg@7:5.1.9-0+deb12u1, libavcodec59@7:5.1.9-0+deb12u1, libavdevice59@7:5.1.9-0+deb12u1, libavfilter8@7:5.1.9-0+deb12u1, libavformat59@7:5.1.9-0+deb12u1, libavutil57@7:5.1.9-0+deb12u1, libpostproc56@7:5.1.9-0+deb12u1, libswresample4@7:5.1.9-0+deb12u1, libswscale6@7:5.1.9-0+deb12u1 |
 | HIGH | [CVE-2026-58049](https://avd.aquasec.com/nvd/cve-2026-58049) | 9 | 0 | hub-pipeline-classifier | ffmpeg@7:5.1.9-0+deb12u1, libavcodec59@7:5.1.9-0+deb12u1, libavdevice59@7:5.1.9-0+deb12u1, libavfilter8@7:5.1.9-0+deb12u1, libavformat59@7:5.1.9-0+deb12u1, libavutil57@7:5.1.9-0+deb12u1, libpostproc56@7:5.1.9-0+deb12u1, libswresample4@7:5.1.9-0+deb12u1, libswscale6@7:5.1.9-0+deb12u1 |
@@ -232,7 +233,6 @@ Generated at `2026-12-03T03:53:35Z` from the latest available Trivy container re
 | HIGH | [CVE-2025-71152](https://avd.aquasec.com/nvd/cve-2025-71152) | 1 | 1 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-0004](https://avd.aquasec.com/nvd/cve-2026-0004) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-0966](https://avd.aquasec.com/nvd/cve-2026-0966) | 1 | 1 | hub-pipeline-classifier | libssh-gcrypt-4@0.10.6-0+deb12u2 |
-| HIGH | [CVE-2026-100016](https://avd.aquasec.com/nvd/cve-2026-100016) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-100026](https://avd.aquasec.com/nvd/cve-2026-100026) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-100051](https://avd.aquasec.com/nvd/cve-2026-100051) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-100072](https://avd.aquasec.com/nvd/cve-2026-100072) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
@@ -325,6 +325,14 @@ Generated at `2026-12-03T03:53:35Z` from the latest available Trivy container re
 | HIGH | [CVE-2026-139792](https://avd.aquasec.com/nvd/cve-2026-139792) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-139795](https://avd.aquasec.com/nvd/cve-2026-139795) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-139801](https://avd.aquasec.com/nvd/cve-2026-139801) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
+| HIGH | [CVE-2026-142836](https://avd.aquasec.com/nvd/cve-2026-142836) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
+| HIGH | [CVE-2026-142850](https://avd.aquasec.com/nvd/cve-2026-142850) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
+| HIGH | [CVE-2026-142864](https://avd.aquasec.com/nvd/cve-2026-142864) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
+| HIGH | [CVE-2026-142881](https://avd.aquasec.com/nvd/cve-2026-142881) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
+| HIGH | [CVE-2026-142907](https://avd.aquasec.com/nvd/cve-2026-142907) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
+| HIGH | [CVE-2026-142910](https://avd.aquasec.com/nvd/cve-2026-142910) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
+| HIGH | [CVE-2026-142913](https://avd.aquasec.com/nvd/cve-2026-142913) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
+| HIGH | [CVE-2026-143009](https://avd.aquasec.com/nvd/cve-2026-143009) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-16554](https://avd.aquasec.com/nvd/cve-2026-16554) | 1 | 0 | hub-pipeline-classifier | libcjson1@1.7.15-1+deb12u4 |
 | HIGH | [CVE-2026-21441](https://avd.aquasec.com/nvd/cve-2026-21441) | 1 | 1 | hub-pipeline-classifier | urllib3@2.2.1 |
 | HIGH | [CVE-2026-23171](https://avd.aquasec.com/nvd/cve-2026-23171) | 1 | 1 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
