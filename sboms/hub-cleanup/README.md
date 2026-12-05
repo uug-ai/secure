@@ -1,6 +1,6 @@
 # hub-cleanup SBOM quality
 
-Collection status: `collected`; collected at `2026-12-04T02:28:19Z`.
+Collection status: `collected`; collected at `2026-12-05T02:25:46Z`.
 
 Overall quality: **Excellent**, **89/100** across **74 packages**.
 
