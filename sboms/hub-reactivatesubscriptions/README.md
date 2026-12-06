@@ -1,6 +1,6 @@
 # hub-reactivatesubscriptions SBOM quality
 
-Collection status: `collected`; collected at `2026-12-05T02:25:46Z`.
+Collection status: `collected`; collected at `2026-12-06T02:26:45Z`.
 
 Overall quality: **Excellent**, **89/100** across **60 packages**.
 
