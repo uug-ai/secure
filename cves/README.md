@@ -1,8 +1,8 @@
 # Critical and high vulnerability findings
 
-Generated at `2026-12-06T03:48:26Z` from the latest available Trivy container reports. Occurrences count every affected package record across scanned images; one advisory can therefore occur more than once in one or more repositories.
+Generated at `2026-12-07T03:48:11Z` from the latest available Trivy container reports. Occurrences count every affected package record across scanned images; one advisory can therefore occur more than once in one or more repositories.
 
-**688 unique findings**: 27 critical and 661 high, with 1354 total occurrences.
+**689 unique findings**: 27 critical and 662 high, with 1355 total occurrences.
 
 | Severity | Advisory | Occurrences | Fixable | Repositories | Packages |
 | --- | --- | ---: | ---: | --- | --- |
@@ -286,6 +286,7 @@ Generated at `2026-12-06T03:48:26Z` from the latest available Trivy container re
 | HIGH | [CVE-2026-139027](https://avd.aquasec.com/nvd/cve-2026-139027) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-139042](https://avd.aquasec.com/nvd/cve-2026-139042) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-139077](https://avd.aquasec.com/nvd/cve-2026-139077) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
+| HIGH | [CVE-2026-139082](https://avd.aquasec.com/nvd/cve-2026-139082) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-139093](https://avd.aquasec.com/nvd/cve-2026-139093) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-139114](https://avd.aquasec.com/nvd/cve-2026-139114) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
 | HIGH | [CVE-2026-139115](https://avd.aquasec.com/nvd/cve-2026-139115) | 1 | 0 | hub-pipeline-classifier | linux-libc-dev@6.1.187-1 |
