@@ -1,6 +1,6 @@
 # Critical and high vulnerability findings
 
-Generated at `2026-12-07T03:48:11Z` from the latest available Trivy container reports. Occurrences count every affected package record across scanned images; one advisory can therefore occur more than once in one or more repositories.
+Generated at `2026-12-08T03:48:16Z` from the latest available Trivy container reports. Occurrences count every affected package record across scanned images; one advisory can therefore occur more than once in one or more repositories.
 
 **689 unique findings**: 27 critical and 662 high, with 1355 total occurrences.
 
