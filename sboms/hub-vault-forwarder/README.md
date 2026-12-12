@@ -1,6 +1,6 @@
 # hub-vault-forwarder SBOM quality
 
-Collection status: `collected`; collected at `2026-12-11T02:31:45Z`.
+Collection status: `collected`; collected at `2026-12-12T02:29:54Z`.
 
 Overall quality: **Excellent**, **88/100** across **8 packages**.
 

@@ -75,13 +75,13 @@ Generated at `2026-12-11T03:51:00Z` from the newest tagged GHCR image available 
 <!-- SBOM_QUALITY_START -->
 ## SBOM quality overview
 
-Generated at `2026-12-11T02:31:45Z`. Quality combines document metadata (20%), package identity (30%), licensing (20%), provenance (15%), and relationships (15%).
+Generated at `2026-12-12T02:29:54Z`. Quality combines document metadata (20%), package identity (30%), licensing (20%), provenance (15%), and relationships (15%).
 
 Legend: 🟢 85-100, 🟡 70-84, 🟠 50-69, 🔴 0-49 or unavailable. This measures SBOM completeness, not vulnerability severity.
 
 | Repository | Collection | Quality | Score | Packages | Versioned | Licensed | PURL | Details |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| [factory](https://github.com/uug-ai/factory) | collected | 🟢 Excellent | 91/100 | 1008 | 100% | 99% | 100% | [Breakdown](sboms/factory/README.md) · [SPDX](sboms/factory/sbom.spdx.json) |
+| [factory](https://github.com/uug-ai/factory) | collected | 🟢 Excellent | 91/100 | 1009 | 100% | 99% | 100% | [Breakdown](sboms/factory/README.md) · [SPDX](sboms/factory/sbom.spdx.json) |
 | [hub-anpr](https://github.com/uug-ai/hub-anpr) | collected | 🟢 Excellent | 89/100 | 75 | 100% | 83% | 100% | [Breakdown](sboms/hub-anpr/README.md) · [SPDX](sboms/hub-anpr/sbom.spdx.json) |
 | [hub-api](https://github.com/uug-ai/hub-api) | collected | 🟢 Excellent | 90/100 | 199 | 100% | 90% | 100% | [Breakdown](sboms/hub-api/README.md) · [SPDX](sboms/hub-api/sbom.spdx.json) |
 | [hub-audit](https://github.com/uug-ai/hub-audit) | unavailable | 🔴 Unavailable | 0/100 | 0 | 0% | 0% | 0% | [Breakdown](sboms/hub-audit/README.md) |
