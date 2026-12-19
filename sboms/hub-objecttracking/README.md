@@ -1,6 +1,6 @@
 # hub-objecttracking SBOM quality
 
-Collection status: `collected`; collected at `2026-12-18T02:24:25Z`.
+Collection status: `collected`; collected at `2026-12-19T02:23:28Z`.
 
 Overall quality: **Excellent**, **89/100** across **69 packages**.
 
