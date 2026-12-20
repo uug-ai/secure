@@ -2,7 +2,7 @@
   "ArtifactID": "sha256:1bad3cb566a47dc7d871eb81e0d6f2dc54a8d5c86586305f632a17ca084f804e",
   "ArtifactName": "ghcr.io/uug-ai/hub-anpr@sha256:a163cea08969130432bd7be935d6b829a742437ef8901f7e184d1a924b623391",
   "ArtifactType": "container_image",
-  "CreatedAt": "2026-12-19T03:48:18.853410141Z",
+  "CreatedAt": "2026-12-20T03:48:18.56799496Z",
   "Metadata": {
     "DiffIDs": [
       "sha256:e56ec1aa98375033e9b733039a6f99a3b4d084d15b396b32505e0b10cc48a96e",
@@ -444,7 +444,7 @@
     ],
     "Size": 399679488
   },
-  "ReportID": "01a28c6a-2f25-763c-9333-40f705063e53",
+  "ReportID": "01a29190-8a07-7f28-bd3b-d9c9ad2e970c",
   "Results": [
     {
       "Class": "os-pkgs",
@@ -5615,7 +5615,559 @@
         }
       ],
       "Target": "ghcr.io/uug-ai/hub-anpr@sha256:a163cea08969130432bd7be935d6b829a742437ef8901f7e184d1a924b623391 (wolfi 20230201)",
-      "Type": "wolfi"
+      "Type": "wolfi",
+      "Vulnerabilities": [
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 7.8,
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-184",
+            "CWE-270"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+          "Fingerprint": "sha256:fdc9eb2dcccb1722ac3df4cd7a03ee48d1aa8743388fdbda0f8cedbe5d426eb1",
+          "FixedVersion": "2.44-r34",
+          "InstalledVersion": "2.44-r32",
+          "LastModifiedDate": "2026-12-18T23:22:45.91Z",
+          "Layer": {
+            "DiffID": "sha256:7aace8af6c1c76721fe1ea5099f792ceea8aaafef68e6d8d6f3468a210688a4a",
+            "Digest": "sha256:0413681f71cb329a91399bb7a4064b3584a0caf4b075cbe7c56c53cbeda8cb03"
+          },
+          "PkgID": "glibc-2.44@2.44-r32",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/glibc-2.44@2.44-r32?arch=x86_64\u0026distro=20230201",
+            "UID": "f38f9bb8913bdb5d"
+          },
+          "PkgName": "glibc-2.44",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-136270",
+          "PublishedDate": "2026-12-08T18:22:36.737Z",
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:110819",
+            "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/2564231",
+            "https://bugzilla.redhat.com/2584374",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.almalinux.org/9/ALSA-2026-110819.html",
+            "https://errata.rockylinux.org/RLSA-2026:110819",
+            "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://linux.oracle.com/cve/CVE-2026-136270.html",
+            "https://linux.oracle.com/errata/ELSA-2026-110775.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
+            "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
+            "https://ubuntu.com/security/notices/USN-9730-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-136270"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable",
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 3
+          },
+          "VulnerabilityID": "CVE-2026-136270"
+        },
+        {
+          "CweIDs": [
+            "CWE-122"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX.\n\nThis character set is only used by the yi_US locale.  The CP1258 character set also has the same issue, but is not supported by any locale.",
+          "Fingerprint": "sha256:8d6a1d5b12ef9218870074a43b0a3ccd73e23956b78cead66b3644f7cfd09966",
+          "FixedVersion": "2.44-r34",
+          "InstalledVersion": "2.44-r32",
+          "LastModifiedDate": "2026-12-18T23:22:45.91Z",
+          "Layer": {
+            "DiffID": "sha256:7aace8af6c1c76721fe1ea5099f792ceea8aaafef68e6d8d6f3468a210688a4a",
+            "Digest": "sha256:0413681f71cb329a91399bb7a4064b3584a0caf4b075cbe7c56c53cbeda8cb03"
+          },
+          "PkgID": "glibc-2.44@2.44-r32",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/glibc-2.44@2.44-r32?arch=x86_64\u0026distro=20230201",
+            "UID": "f38f9bb8913bdb5d"
+          },
+          "PkgName": "glibc-2.44",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146838",
+          "PublishedDate": "2026-12-08T23:18:29.59Z",
+          "References": [
+            "https://linux.oracle.com/cve/CVE-2026-146838.html",
+            "https://linux.oracle.com/errata/ELSA-2026-116484.html",
+            "https://sourceware.org/bugzilla/show_bug.cgi?id=35092",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036;hb=HEAD",
+            "https://www.cve.org/CVERecord?id=CVE-2026-146838"
+          ],
+          "Severity": "MEDIUM",
+          "Status": "fixed",
+          "Title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ...",
+          "VendorSeverity": {
+            "oracle-oval": 3,
+            "ubuntu": 2
+          },
+          "VulnerabilityID": "CVE-2026-146838"
+        },
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 7.8,
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-184",
+            "CWE-270"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+          "Fingerprint": "sha256:ddddbdfdbc0554637585fad0ac13627bda69970c50c18612ac70eb716d459c40",
+          "FixedVersion": "2.44-r34",
+          "InstalledVersion": "2.44-r32",
+          "LastModifiedDate": "2026-12-18T23:22:45.91Z",
+          "Layer": {
+            "DiffID": "sha256:7aace8af6c1c76721fe1ea5099f792ceea8aaafef68e6d8d6f3468a210688a4a",
+            "Digest": "sha256:0413681f71cb329a91399bb7a4064b3584a0caf4b075cbe7c56c53cbeda8cb03"
+          },
+          "PkgID": "glibc-2.44-iconv-common@2.44-r32",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/glibc-2.44-iconv-common@2.44-r32?arch=x86_64\u0026distro=20230201",
+            "UID": "a27d8efbef421f32"
+          },
+          "PkgName": "glibc-2.44-iconv-common",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-136270",
+          "PublishedDate": "2026-12-08T18:22:36.737Z",
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:110819",
+            "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/2564231",
+            "https://bugzilla.redhat.com/2584374",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.almalinux.org/9/ALSA-2026-110819.html",
+            "https://errata.rockylinux.org/RLSA-2026:110819",
+            "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://linux.oracle.com/cve/CVE-2026-136270.html",
+            "https://linux.oracle.com/errata/ELSA-2026-110775.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
+            "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
+            "https://ubuntu.com/security/notices/USN-9730-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-136270"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable",
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 3
+          },
+          "VulnerabilityID": "CVE-2026-136270"
+        },
+        {
+          "CweIDs": [
+            "CWE-122"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX.\n\nThis character set is only used by the yi_US locale.  The CP1258 character set also has the same issue, but is not supported by any locale.",
+          "Fingerprint": "sha256:4e9158f73701dc0daeeeed17260b7afce9f0d72d910e5a4715822db7f6e01c07",
+          "FixedVersion": "2.44-r34",
+          "InstalledVersion": "2.44-r32",
+          "LastModifiedDate": "2026-12-18T23:22:45.91Z",
+          "Layer": {
+            "DiffID": "sha256:7aace8af6c1c76721fe1ea5099f792ceea8aaafef68e6d8d6f3468a210688a4a",
+            "Digest": "sha256:0413681f71cb329a91399bb7a4064b3584a0caf4b075cbe7c56c53cbeda8cb03"
+          },
+          "PkgID": "glibc-2.44-iconv-common@2.44-r32",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/glibc-2.44-iconv-common@2.44-r32?arch=x86_64\u0026distro=20230201",
+            "UID": "a27d8efbef421f32"
+          },
+          "PkgName": "glibc-2.44-iconv-common",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146838",
+          "PublishedDate": "2026-12-08T23:18:29.59Z",
+          "References": [
+            "https://linux.oracle.com/cve/CVE-2026-146838.html",
+            "https://linux.oracle.com/errata/ELSA-2026-116484.html",
+            "https://sourceware.org/bugzilla/show_bug.cgi?id=35092",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036;hb=HEAD",
+            "https://www.cve.org/CVERecord?id=CVE-2026-146838"
+          ],
+          "Severity": "MEDIUM",
+          "Status": "fixed",
+          "Title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ...",
+          "VendorSeverity": {
+            "oracle-oval": 3,
+            "ubuntu": 2
+          },
+          "VulnerabilityID": "CVE-2026-146838"
+        },
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 7.8,
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-184",
+            "CWE-270"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+          "Fingerprint": "sha256:e13f90c175508330e2706a09e6c726f7a47335f17f4e62d93d9dcbbd9b4253d2",
+          "FixedVersion": "2.44-r34",
+          "InstalledVersion": "2.44-r32",
+          "LastModifiedDate": "2026-12-18T23:22:45.91Z",
+          "Layer": {
+            "DiffID": "sha256:7aace8af6c1c76721fe1ea5099f792ceea8aaafef68e6d8d6f3468a210688a4a",
+            "Digest": "sha256:0413681f71cb329a91399bb7a4064b3584a0caf4b075cbe7c56c53cbeda8cb03"
+          },
+          "PkgID": "glibc-2.44-locale-posix@2.44-r32",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r32?arch=x86_64\u0026distro=20230201",
+            "UID": "fe85e02ba974ac53"
+          },
+          "PkgName": "glibc-2.44-locale-posix",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-136270",
+          "PublishedDate": "2026-12-08T18:22:36.737Z",
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:110819",
+            "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/2564231",
+            "https://bugzilla.redhat.com/2584374",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.almalinux.org/9/ALSA-2026-110819.html",
+            "https://errata.rockylinux.org/RLSA-2026:110819",
+            "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://linux.oracle.com/cve/CVE-2026-136270.html",
+            "https://linux.oracle.com/errata/ELSA-2026-110775.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
+            "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
+            "https://ubuntu.com/security/notices/USN-9730-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-136270"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable",
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 3
+          },
+          "VulnerabilityID": "CVE-2026-136270"
+        },
+        {
+          "CweIDs": [
+            "CWE-122"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX.\n\nThis character set is only used by the yi_US locale.  The CP1258 character set also has the same issue, but is not supported by any locale.",
+          "Fingerprint": "sha256:b49ef64dc29b1ebb6bef60472eb2d054151de7806aea5f855cd5330e3ed7f3bf",
+          "FixedVersion": "2.44-r34",
+          "InstalledVersion": "2.44-r32",
+          "LastModifiedDate": "2026-12-18T23:22:45.91Z",
+          "Layer": {
+            "DiffID": "sha256:7aace8af6c1c76721fe1ea5099f792ceea8aaafef68e6d8d6f3468a210688a4a",
+            "Digest": "sha256:0413681f71cb329a91399bb7a4064b3584a0caf4b075cbe7c56c53cbeda8cb03"
+          },
+          "PkgID": "glibc-2.44-locale-posix@2.44-r32",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/glibc-2.44-locale-posix@2.44-r32?arch=x86_64\u0026distro=20230201",
+            "UID": "fe85e02ba974ac53"
+          },
+          "PkgName": "glibc-2.44-locale-posix",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146838",
+          "PublishedDate": "2026-12-08T23:18:29.59Z",
+          "References": [
+            "https://linux.oracle.com/cve/CVE-2026-146838.html",
+            "https://linux.oracle.com/errata/ELSA-2026-116484.html",
+            "https://sourceware.org/bugzilla/show_bug.cgi?id=35092",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036;hb=HEAD",
+            "https://www.cve.org/CVERecord?id=CVE-2026-146838"
+          ],
+          "Severity": "MEDIUM",
+          "Status": "fixed",
+          "Title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ...",
+          "VendorSeverity": {
+            "oracle-oval": 3,
+            "ubuntu": 2
+          },
+          "VulnerabilityID": "CVE-2026-146838"
+        },
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 7.8,
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-184",
+            "CWE-270"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+          "Fingerprint": "sha256:a5933e4e19a02547b546bd88ef2d7005348cf4a310755b4a34211bc2b2f41076",
+          "FixedVersion": "2.44-r34",
+          "InstalledVersion": "2.44-r32",
+          "LastModifiedDate": "2026-12-18T23:22:45.91Z",
+          "Layer": {
+            "DiffID": "sha256:7aace8af6c1c76721fe1ea5099f792ceea8aaafef68e6d8d6f3468a210688a4a",
+            "Digest": "sha256:0413681f71cb329a91399bb7a4064b3584a0caf4b075cbe7c56c53cbeda8cb03"
+          },
+          "PkgID": "ld-linux-2.44@2.44-r32",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ld-linux-2.44@2.44-r32?arch=x86_64\u0026distro=20230201",
+            "UID": "5d2e57f5f023077f"
+          },
+          "PkgName": "ld-linux-2.44",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-136270",
+          "PublishedDate": "2026-12-08T18:22:36.737Z",
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:110819",
+            "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/2564231",
+            "https://bugzilla.redhat.com/2584374",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.almalinux.org/9/ALSA-2026-110819.html",
+            "https://errata.rockylinux.org/RLSA-2026:110819",
+            "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://linux.oracle.com/cve/CVE-2026-136270.html",
+            "https://linux.oracle.com/errata/ELSA-2026-110775.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
+            "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
+            "https://ubuntu.com/security/notices/USN-9730-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-136270"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable",
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 3
+          },
+          "VulnerabilityID": "CVE-2026-136270"
+        },
+        {
+          "CweIDs": [
+            "CWE-122"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX.\n\nThis character set is only used by the yi_US locale.  The CP1258 character set also has the same issue, but is not supported by any locale.",
+          "Fingerprint": "sha256:f5c4be5fd66f163ad0863a897578444a13ef0f6b84c9640d6f3ab7f60f63f781",
+          "FixedVersion": "2.44-r34",
+          "InstalledVersion": "2.44-r32",
+          "LastModifiedDate": "2026-12-18T23:22:45.91Z",
+          "Layer": {
+            "DiffID": "sha256:7aace8af6c1c76721fe1ea5099f792ceea8aaafef68e6d8d6f3468a210688a4a",
+            "Digest": "sha256:0413681f71cb329a91399bb7a4064b3584a0caf4b075cbe7c56c53cbeda8cb03"
+          },
+          "PkgID": "ld-linux-2.44@2.44-r32",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/ld-linux-2.44@2.44-r32?arch=x86_64\u0026distro=20230201",
+            "UID": "5d2e57f5f023077f"
+          },
+          "PkgName": "ld-linux-2.44",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146838",
+          "PublishedDate": "2026-12-08T23:18:29.59Z",
+          "References": [
+            "https://linux.oracle.com/cve/CVE-2026-146838.html",
+            "https://linux.oracle.com/errata/ELSA-2026-116484.html",
+            "https://sourceware.org/bugzilla/show_bug.cgi?id=35092",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036;hb=HEAD",
+            "https://www.cve.org/CVERecord?id=CVE-2026-146838"
+          ],
+          "Severity": "MEDIUM",
+          "Status": "fixed",
+          "Title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ...",
+          "VendorSeverity": {
+            "oracle-oval": 3,
+            "ubuntu": 2
+          },
+          "VulnerabilityID": "CVE-2026-146838"
+        },
+        {
+          "CVSS": {
+            "redhat": {
+              "V3Score": 7.8,
+              "V3Vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+            }
+          },
+          "CweIDs": [
+            "CWE-184",
+            "CWE-270"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation.\n\nThe attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+          "Fingerprint": "sha256:f701daf83d9c77c66a0b0f6942f2a81b4b11bca542a58f69628e7df085fe23af",
+          "FixedVersion": "2.44-r34",
+          "InstalledVersion": "2.44-r32",
+          "LastModifiedDate": "2026-12-18T23:22:45.91Z",
+          "Layer": {
+            "DiffID": "sha256:7aace8af6c1c76721fe1ea5099f792ceea8aaafef68e6d8d6f3468a210688a4a",
+            "Digest": "sha256:0413681f71cb329a91399bb7a4064b3584a0caf4b075cbe7c56c53cbeda8cb03"
+          },
+          "PkgID": "libcrypt1-2.44@2.44-r32",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/libcrypt1-2.44@2.44-r32?arch=x86_64\u0026distro=20230201",
+            "UID": "1758462b9315ea92"
+          },
+          "PkgName": "libcrypt1-2.44",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-136270",
+          "PublishedDate": "2026-12-08T18:22:36.737Z",
+          "References": [
+            "https://access.redhat.com/errata/RHSA-2026:110819",
+            "https://access.redhat.com/security/cve/CVE-2026-136270",
+            "https://bugzilla.redhat.com/2564231",
+            "https://bugzilla.redhat.com/2584374",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2564231",
+            "https://bugzilla.redhat.com/show_bug.cgi?id=2584374",
+            "https://creativecommons.org/licenses/by/4.0/",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270",
+            "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243",
+            "https://errata.almalinux.org/9/ALSA-2026-110819.html",
+            "https://errata.rockylinux.org/RLSA-2026:110819",
+            "https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u",
+            "https://linux.oracle.com/cve/CVE-2026-136270.html",
+            "https://linux.oracle.com/errata/ELSA-2026-110775.html",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-136270",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
+            "https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7",
+            "https://ubuntu.com/security/notices/USN-9730-1",
+            "https://www.cve.org/CVERecord?id=CVE-2026-136270"
+          ],
+          "Severity": "HIGH",
+          "Status": "fixed",
+          "Title": "glibc: Privilege escalation in AT_SECURE programs using OUTPUT_CHARSET environment variable",
+          "VendorSeverity": {
+            "alma": 3,
+            "amazon": 3,
+            "oracle-oval": 3,
+            "redhat": 3,
+            "rocky": 3,
+            "ubuntu": 3
+          },
+          "VulnerabilityID": "CVE-2026-136270"
+        },
+        {
+          "CweIDs": [
+            "CWE-122"
+          ],
+          "DataSource": {
+            "ID": "wolfi",
+            "Name": "Wolfi Secdb",
+            "URL": "https://packages.wolfi.dev/os/security.json"
+          },
+          "Description": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX.\n\nThis character set is only used by the yi_US locale.  The CP1258 character set also has the same issue, but is not supported by any locale.",
+          "Fingerprint": "sha256:20eb4e2a2b826fb7c03325920ef1404a901cd5308ab99f5e6c75745ec4dc9db9",
+          "FixedVersion": "2.44-r34",
+          "InstalledVersion": "2.44-r32",
+          "LastModifiedDate": "2026-12-18T23:22:45.91Z",
+          "Layer": {
+            "DiffID": "sha256:7aace8af6c1c76721fe1ea5099f792ceea8aaafef68e6d8d6f3468a210688a4a",
+            "Digest": "sha256:0413681f71cb329a91399bb7a4064b3584a0caf4b075cbe7c56c53cbeda8cb03"
+          },
+          "PkgID": "libcrypt1-2.44@2.44-r32",
+          "PkgIdentifier": {
+            "PURL": "pkg:apk/wolfi/libcrypt1-2.44@2.44-r32?arch=x86_64\u0026distro=20230201",
+            "UID": "1758462b9315ea92"
+          },
+          "PkgName": "libcrypt1-2.44",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-146838",
+          "PublishedDate": "2026-12-08T23:18:29.59Z",
+          "References": [
+            "https://linux.oracle.com/cve/CVE-2026-146838.html",
+            "https://linux.oracle.com/errata/ELSA-2026-116484.html",
+            "https://sourceware.org/bugzilla/show_bug.cgi?id=35092",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036",
+            "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036;hb=HEAD",
+            "https://www.cve.org/CVERecord?id=CVE-2026-146838"
+          ],
+          "Severity": "MEDIUM",
+          "Status": "fixed",
+          "Title": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due t ...",
+          "VendorSeverity": {
+            "oracle-oval": 3,
+            "ubuntu": 2
+          },
+          "VulnerabilityID": "CVE-2026-146838"
+        }
+      ]
     },
     {
       "Class": "lang-pkgs",
