@@ -1,8 +1,8 @@
 # hub-pipeline-classifier SBOM quality
 
-Collection status: `collected`; collected at `2026-12-20T02:23:03Z`.
+Collection status: `collected`; collected at `2026-12-21T02:26:36Z`.
 
-Overall quality: **Excellent**, **87/100** across **62 packages**.
+Overall quality: **Excellent**, **87/100** across **63 packages**.
 
 | Category | Field | Coverage | Points | Gap |
 | --- | --- | ---: | ---: | ---: |
@@ -11,8 +11,8 @@ Overall quality: **Excellent**, **87/100** across **62 packages**.
 | Identity | Package SPDX IDs | 100% | 5/5 | +0 |
 | Identity | Versions | 100% | 10/10 | +0 |
 | Identity | PURLs | 100% | 10/10 | +0 |
-| Licensing | Declared licenses | 71% | 7/10 | +3 |
-| Licensing | Concluded licenses | 89% | 8/10 | +2 |
+| Licensing | Declared licenses | 70% | 7/10 | +3 |
+| Licensing | Concluded licenses | 87% | 8/10 | +2 |
 | Provenance | Suppliers | 0% | 0/7 | +7 |
 | Provenance | Download locations | 95% | 7/8 | +1 |
 | Relationships | Document describes | 100% | 5/5 | +0 |

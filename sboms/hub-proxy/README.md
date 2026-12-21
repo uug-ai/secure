@@ -1,6 +1,6 @@
 # hub-proxy SBOM quality
 
-Collection status: `collected`; collected at `2026-12-20T02:23:03Z`.
+Collection status: `collected`; collected at `2026-12-21T02:26:36Z`.
 
 Overall quality: **Excellent**, **87/100** across **27 packages**.
 
