@@ -1,8 +1,8 @@
 # hub-pipeline-notification SBOM quality
 
-Collection status: `collected`; collected at `2026-12-22T02:25:24Z`.
+Collection status: `collected`; collected at `2026-12-23T02:24:44Z`.
 
-Overall quality: **Excellent**, **90/100** across **102 packages**.
+Overall quality: **Excellent**, **91/100** across **101 packages**.
 
 | Category | Field | Coverage | Points | Gap |
 | --- | --- | ---: | ---: | ---: |
@@ -12,7 +12,7 @@ Overall quality: **Excellent**, **90/100** across **102 packages**.
 | Identity | Versions | 100% | 10/10 | +0 |
 | Identity | PURLs | 100% | 10/10 | +0 |
 | Licensing | Declared licenses | 90% | 9/10 | +1 |
-| Licensing | Concluded licenses | 89% | 8/10 | +2 |
+| Licensing | Concluded licenses | 90% | 9/10 | +1 |
 | Provenance | Suppliers | 0% | 0/7 | +7 |
 | Provenance | Download locations | 100% | 8/8 | +0 |
 | Relationships | Document describes | 100% | 5/5 | +0 |

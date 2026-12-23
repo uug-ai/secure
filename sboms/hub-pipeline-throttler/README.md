@@ -1,6 +1,6 @@
 # hub-pipeline-throttler SBOM quality
 
-Collection status: `collected`; collected at `2026-12-22T02:25:24Z`.
+Collection status: `collected`; collected at `2026-12-23T02:24:44Z`.
 
 Overall quality: **Excellent**, **89/100** across **76 packages**.
 
