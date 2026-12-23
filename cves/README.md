@@ -1,8 +1,8 @@
 # Critical and high vulnerability findings
 
-Generated at `2026-12-22T03:47:58Z` from the latest available Trivy container reports. Occurrences count every affected package record across scanned images; one advisory can therefore occur more than once in one or more repositories.
+Generated at `2026-12-23T03:48:06Z` from the latest available Trivy container reports. Occurrences count every affected package record across scanned images; one advisory can therefore occur more than once in one or more repositories.
 
-**316 unique findings**: 19 critical and 297 high, with 932 total occurrences.
+**317 unique findings**: 19 critical and 298 high, with 937 total occurrences.
 
 | Severity | Advisory | Occurrences | Fixable | Repositories | Packages |
 | --- | --- | ---: | ---: | --- | --- |
@@ -83,6 +83,7 @@ Generated at `2026-12-22T03:47:58Z` from the latest available Trivy container re
 | HIGH | [CVE-2026-117610](https://avd.aquasec.com/nvd/cve-2026-117610) | 5 | 3 | hub-pipeline-classifier, hub-pipeline-dominantcolors, hub-pipeline-sprite, hub-vlm | libexpat1-dev@2.5.0-1+deb12u5, libexpat1@2.5.0-1+deb12u5, libexpat@2.9.0-r0 |
 | HIGH | [CVE-2026-118370](https://avd.aquasec.com/nvd/cve-2026-118370) | 5 | 3 | hub-pipeline-classifier, hub-pipeline-dominantcolors, hub-pipeline-sprite, hub-vlm | libexpat1-dev@2.5.0-1+deb12u5, libexpat1@2.5.0-1+deb12u5, libexpat@2.9.0-r0 |
 | HIGH | [CVE-2026-136270](https://avd.aquasec.com/nvd/cve-2026-136270) | 5 | 5 | hub-anpr | glibc-2.44-iconv-common@2.44-r32, glibc-2.44-locale-posix@2.44-r32, glibc-2.44@2.44-r32, ld-linux-2.44@2.44-r32, libcrypt1-2.44@2.44-r32 |
+| HIGH | [CVE-2026-146838](https://avd.aquasec.com/nvd/cve-2026-146838) | 5 | 5 | hub-anpr | glibc-2.44-iconv-common@2.44-r32, glibc-2.44-locale-posix@2.44-r32, glibc-2.44@2.44-r32, ld-linux-2.44@2.44-r32, libcrypt1-2.44@2.44-r32 |
 | HIGH | [CVE-2025-6020](https://avd.aquasec.com/nvd/cve-2025-6020) | 4 | 4 | hub-pipeline-classifier | libpam-modules-bin@1.5.2-6+deb12u2, libpam-modules@1.5.2-6+deb12u2, libpam-runtime@1.5.2-6+deb12u2, libpam0g@1.5.2-6+deb12u2 |
 | HIGH | [CVE-2025-69720](https://avd.aquasec.com/nvd/cve-2025-69720) | 4 | 0 | hub-pipeline-classifier | libncursesw6@6.4-4, libtinfo6@6.4-4, ncurses-base@6.4-4, ncurses-bin@6.4-4 |
 | HIGH | [CVE-2026-107364](https://avd.aquasec.com/nvd/cve-2026-107364) | 4 | 0 | hub-pipeline-classifier | libgssapi-krb5-2@1.20.1-2+deb12u5, libk5crypto3@1.20.1-2+deb12u5, libkrb5-3@1.20.1-2+deb12u5, libkrb5support0@1.20.1-2+deb12u5 |
