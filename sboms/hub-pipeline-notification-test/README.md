@@ -1,6 +1,6 @@
 # hub-pipeline-notification-test SBOM quality
 
-Collection status: `collected`; collected at `2026-12-25T02:25:01Z`.
+Collection status: `collected`; collected at `2026-12-26T02:23:36Z`.
 
 Overall quality: **Excellent**, **89/100** across **84 packages**.
 
