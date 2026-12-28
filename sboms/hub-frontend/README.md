@@ -1,6 +1,6 @@
 # hub-frontend SBOM quality
 
-Collection status: `collected`; collected at `2026-12-27T02:25:05Z`.
+Collection status: `collected`; collected at `2026-12-28T02:26:25Z`.
 
 Overall quality: **Excellent**, **91/100** across **1330 packages**.
 
