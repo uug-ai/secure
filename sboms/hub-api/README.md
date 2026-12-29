@@ -1,6 +1,6 @@
 # hub-api SBOM quality
 
-Collection status: `collected`; collected at `2026-12-28T02:26:25Z`.
+Collection status: `collected`; collected at `2026-12-29T02:37:17Z`.
 
 Overall quality: **Excellent**, **91/100** across **198 packages**.
 
