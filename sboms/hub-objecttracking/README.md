@@ -1,8 +1,8 @@
 # hub-objecttracking SBOM quality
 
-Collection status: `collected`; collected at `2027-01-01T02:26:01Z`.
+Collection status: `collected`; collected at `2027-01-02T02:24:42Z`.
 
-Overall quality: **Excellent**, **89/100** across **69 packages**.
+Overall quality: **Excellent**, **89/100** across **71 packages**.
 
 | Category | Field | Coverage | Points | Gap |
 | --- | --- | ---: | ---: | ---: |
@@ -12,7 +12,7 @@ Overall quality: **Excellent**, **89/100** across **69 packages**.
 | Identity | Versions | 100% | 10/10 | +0 |
 | Identity | PURLs | 100% | 10/10 | +0 |
 | Licensing | Declared licenses | 86% | 8/10 | +2 |
-| Licensing | Concluded licenses | 84% | 8/10 | +2 |
+| Licensing | Concluded licenses | 85% | 8/10 | +2 |
 | Provenance | Suppliers | 0% | 0/7 | +7 |
 | Provenance | Download locations | 100% | 8/8 | +0 |
 | Relationships | Document describes | 100% | 5/5 | +0 |
